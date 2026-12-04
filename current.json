@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-04T10:17:17.036Z",
-  "dataRevision": "3fe8cec26234bf6df892ac1a8b502c64db89290b08b3a3c6ab3469ff1afb7489",
+  "snapshotAt": "2026-12-04T20:48:53.712Z",
+  "dataRevision": "2cf1a37b03f9c141495b8113dc5e5bb8496a845190015fb7a65f4647c8d187fb",
   "sourceHealth": [
     {
       "sourceId": "anthropic-greenhouse",
       "company": "Anthropic",
       "status": "ok",
-      "fetchedAt": "2026-12-04T10:17:17.036Z",
-      "jobCount": 650,
+      "fetchedAt": "2026-12-04T20:48:53.712Z",
+      "jobCount": 656,
       "message": "Reviewed source contract valid"
     },
     {
       "sourceId": "binance-lever",
       "company": "Binance",
       "status": "ok",
-      "fetchedAt": "2026-12-04T10:17:17.036Z",
+      "fetchedAt": "2026-12-04T20:48:53.712Z",
       "jobCount": 4,
       "message": "Reviewed source contract valid"
     }
   ],
   "activeJobCount": 47,
   "newJobCount": 1,
-  "removedJobCount": 0,
+  "removedJobCount": 1,
   "roleFamilyStats": [
     {
       "roleFamily": "ai-engineering",
-      "jobCount": 32,
-      "delta7d": 0
+      "jobCount": 31,
+      "delta7d": -1
     },
     {
       "roleFamily": "data-science",
-      "jobCount": 15,
-      "delta7d": -5
+      "jobCount": 16,
+      "delta7d": -4
     }
   ],
   "skillStats": [
     {
-      "skillId": "llm",
-      "jobCount": 26,
-      "share": 0.5532,
-      "delta7d": 0.0235
+      "skillId": "machine-learning",
+      "jobCount": 20,
+      "share": 0.4255,
+      "delta7d": 0.0207
     },
     {
-      "skillId": "machine-learning",
-      "jobCount": 19,
-      "share": 0.4043,
-      "delta7d": 0.0177
+      "skillId": "llm",
+      "jobCount": 25,
+      "share": 0.5319,
+      "delta7d": 0.0205
     },
     {
       "skillId": "data-analysis",
@@ -74,9 +74,9 @@
     },
     {
       "skillId": "python",
-      "jobCount": 31,
-      "share": 0.6596,
-      "delta7d": -0.0178
+      "jobCount": 32,
+      "share": 0.6809,
+      "delta7d": -0.0148
     }
   ],
   "jobs": [
@@ -109,7 +109,7 @@
       "constraints": [],
       "publishedAt": "2026-07-16T17:26:57-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "8232bf579f0a99aa06bc63a25eef02c7a5650f0e325edc8eaf3f509d41543eb4",
       "intelligence": {
@@ -142,7 +142,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -177,7 +177,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:48:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "cd16ef8ba2640c4fcfc01a434b3ddd43f1817ce810d056a694f1265bf1be5bdf",
       "intelligence": {
@@ -218,7 +218,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -250,7 +250,7 @@
       "constraints": [],
       "publishedAt": "2024-04-22T12:52:37-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "8adbb630d50d752af69e4f695f1aa46824914eca10b6c041dcafa2dddc09d429",
       "intelligence": {
@@ -277,7 +277,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -311,8 +311,8 @@
       ],
       "constraints": [],
       "publishedAt": "2026-08-14T19:48:45-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "updatedAt": "2026-12-04T07:07:54-05:00",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "32d21951200ad71798d26ce7c20f1cf52e8ac5f6bc348d68c32b9e27252bc44a",
       "intelligence": {
@@ -353,7 +353,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -388,7 +388,7 @@
       "constraints": [],
       "publishedAt": "2026-10-25T20:37:52-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "03633a7afab00b05132b7769a98492c1af3d2c7ec232b7e4bbba6efeccd40b88",
       "intelligence": {
@@ -429,7 +429,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -462,7 +462,7 @@
       "constraints": [],
       "publishedAt": "2026-04-23T10:35:36-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "8d1b01b29fa5d59fb9d1eead5715b850a8825cdaff3eecb3e0d7b7d93a017145",
       "intelligence": {
@@ -495,7 +495,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -530,7 +530,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:45:44-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "067457e5b5635770a3081e07993c3c76ee435dcc4bf06264805ca6fb3d9b380d",
       "intelligence": {
@@ -571,7 +571,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -604,7 +604,7 @@
       "constraints": [],
       "publishedAt": "2025-10-10T13:58:48-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "4c0ac6c0b6c09da3a62e4d909d83711451d19df54fe3dc3a1f9dc1e56d69f5ee",
       "intelligence": {
@@ -637,7 +637,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -670,7 +670,7 @@
       "constraints": [],
       "publishedAt": "2026-04-23T10:43:13-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b6d55b1bdff3d4735a226693d2bb7d560dd8a560dfbf2702834ad2b3f018b22b",
       "intelligence": {
@@ -703,7 +703,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -738,7 +738,7 @@
       "constraints": [],
       "publishedAt": "2026-01-13T23:54:46-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "d99818b5a345e60c1c570acca373e19b94f4baf4f142f3879ffc2a25669a207f",
       "intelligence": {
@@ -779,7 +779,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -814,7 +814,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T12:22:17-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b5d6b276b4bb8e0725d1793820cdfde14b169f452951ff99bf014d770c9b5a17",
       "intelligence": {
@@ -855,7 +855,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -891,7 +891,7 @@
       "constraints": [],
       "publishedAt": "2025-03-31T14:08:49-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "3196408abf2df3ca1e05b0cdf66160f75241162dc12d6b468672e08ee72aca3d",
       "intelligence": {
@@ -933,7 +933,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -969,7 +969,7 @@
       "constraints": [],
       "publishedAt": "2025-04-14T16:30:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "893e54916f38900f8f05cd745262e6307c6e08ca0553881338195eed3610872c",
       "intelligence": {
@@ -1011,7 +1011,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1045,7 +1045,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T13:52:27-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "f34b2dbe265ff7dca47a56dc68e3356a037a2f0a004d128c4d0ab1e6916fae66",
       "intelligence": {
@@ -1080,7 +1080,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1116,7 +1116,7 @@
       "constraints": [],
       "publishedAt": "2026-06-02T18:08:52-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "e524559b1762427e282d10078b9cda228de2218ac534a6bc512b073921008872",
       "intelligence": {
@@ -1158,7 +1158,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1194,7 +1194,7 @@
       "constraints": [],
       "publishedAt": "2026-07-22T14:09:36-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "f56781b2aa4fbf0c759d6419642c78125ea0b2b0a7985aeee29535770f3a6049",
       "intelligence": {
@@ -1236,7 +1236,76 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5285246008",
+      "source": "greenhouse",
+      "sourceJobId": "5285246008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5285246008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
+      "company": "Anthropic",
+      "title": "Research Engineer/Research Scientist, Computer Use",
+      "normalizedTitle": "research engineer/research scientist, computer use",
+      "roleFamily": "data-science",
+      "locations": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>The Computer Use team focuses on teaching Claude to see, use, and understand computer interfaces. As a Research Engineer on the team, you'll work on advancing our models' ability to reliably and safely operate real software. We're looking for someone who's genuinely excited about both the research and the product sides of computer use.</p> <p>Your work will translate directly into model improvements in our own and our customers' products. You can try Claude's computer use capabilities today through the Claude in Chrome extension and Claude Cowork.</p> <h2>Key Responsibilities:</h2> <ul> <li>Design and run experiments to improve Claude's perception and agentic capabilities</li> <li>Develop robust, reliable evaluation frameworks for measuring our models' ability to complete complex computer tasks</li> <li>Build and improve computer use and vision reinforcement learning training environments</li> <li>Create pipelines and tools to test and validate complex RL environments</li> <li>Collaborate with teams across the model training and infrastructure stack to improve our production training setup</li> <li>Partner with product teams to bring research advances into production</li> </ul> <h2>Minimum Qualifications:</h2> <ul> <li>Software engineering experience and proficiency in Python</li> <li>Experience training, fine-tuning, or evaluating machine learning models</li> <li>Strong communication skills and a collaborative working style</li> <li>Care about the societal impacts and safety of your work</li> </ul> <h2>Preferred Qualifications:</h2> <ul> <li>Experience training models for computer use or other agentic capabilities</li> <li>Experience with reinforcement learning, particularly in long-horizon or sparse-reward settings</li> <li>Familiarity with multimodal model training</li> <li>Experience building evaluations or benchmarks for agentic systems</li> <li>Experience building reinforcement learning environments, simulation systems, or large-scale ML infrastructure</li> <li>Experience working closely with product teams to drive model improvements</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>$500,000</span><span class=\"divider\">&mdash;</span><span>$850,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "machine-learning",
+        "responsible-ai",
+        "python"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-06-30T13:39:33-04:00",
+      "updatedAt": "2026-12-04T15:12:34-05:00",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
+      "status": "active",
+      "contentFingerprint": "f50e76622d39ccb9bcaa96a6ab55e6e2a45b53954668454a2ca8fcac2c0f2006",
+      "intelligence": {
+        "jobId": "greenhouse:5285246008",
+        "matchScore": 59,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 53,
+          "evidence": 57,
+          "semantic": 61,
+          "adjacency": 94,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-nlp",
+            "requirement": "岗位技能要求：machine learning",
+            "score": 95
+          },
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：machine learning ↔ 岗位文本归一化",
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [
+          "待补证据：python"
+        ],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1270,7 +1339,7 @@
       "constraints": [],
       "publishedAt": "2026-09-01T12:25:46-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "72e1a457c6223ab285a3a65c9728d89a18fea629badab0b59934620326aa4857",
       "intelligence": {
@@ -1305,7 +1374,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1338,7 +1407,7 @@
       "constraints": [],
       "publishedAt": "2026-09-29T15:03:37-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "982d147db3ddbdf0b1958098339f82e065963696d04ecb978939d6b38fcb2f07",
       "intelligence": {
@@ -1367,7 +1436,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1401,7 +1470,7 @@
       "constraints": [],
       "publishedAt": "2026-09-09T15:19:17-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "56569e4d0708e3ae4a6c1d43a3734b88e473ab1ed94be6761f6caa4ea707b2d4",
       "intelligence": {
@@ -1436,7 +1505,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1470,7 +1539,7 @@
       "constraints": [],
       "publishedAt": "2026-11-21T07:52:27-05:00",
       "updatedAt": "2026-12-04T05:00:37-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "f75a8cf12798d4d4cc9dfd933d00a70fbec905dbca2763c581840fb6e13f2dd2",
       "intelligence": {
@@ -1505,7 +1574,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1538,7 +1607,7 @@
       "constraints": [],
       "publishedAt": "2026-02-12T03:43:42-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "751fe47ee2e950a160b6d9bc4fc7cff236c96ae2f272611ebf3acb85b0b72bb6",
       "intelligence": {
@@ -1567,7 +1636,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1602,7 +1671,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T16:39:21-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "d911f93c72d900b6fe6cfc79866456cb62826cc43d4aa52c915e279c0a0c1de7",
       "intelligence": {
@@ -1638,7 +1707,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1673,7 +1742,7 @@
       "constraints": [],
       "publishedAt": "2026-02-11T12:34:39-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "7e0e8756934210fa0b405926ee8b3e20f2a3bb4d5c69e8c007ead37f16ebff4a",
       "intelligence": {
@@ -1709,7 +1778,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1745,7 +1814,7 @@
       "constraints": [],
       "publishedAt": "2026-08-17T15:13:40-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "491ec7d7a3c9bedbb1ca34801621f36eb09502893bd49cc91ab64ccf056e2009",
       "intelligence": {
@@ -1782,7 +1851,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1815,7 +1884,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T22:57:03-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "dc8df1bf8f1169ece04694b82fc11a139244625ff316af3173afa3ca0965619b",
       "intelligence": {
@@ -1844,7 +1913,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1881,7 +1950,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:52:20-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b374918719f9780a630705ea2548bb43096c83471e6f857a694b7cd279c940bb",
       "intelligence": {
@@ -1919,7 +1988,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1952,7 +2021,7 @@
       "constraints": [],
       "publishedAt": "2026-09-04T11:26:23-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "fb00103968e424a0b73a1dac49b34ba478bff5331db15d8a404fc6764c240b2a",
       "intelligence": {
@@ -1981,7 +2050,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2014,73 +2083,11 @@
       "constraints": [],
       "publishedAt": "2026-10-06T16:06:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "a5549d8ff99ed61bf5e132251c9d973305bdb4018a91d379762068470b6212c6",
       "intelligence": {
         "jobId": "greenhouse:5445760008",
-        "matchScore": 47,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 38,
-          "evidence": 38,
-          "semantic": 61,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [
-          "待补证据：llm"
-        ],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5390795008",
-      "source": "greenhouse",
-      "sourceJobId": "5390795008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390795008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5390795008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390795008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Enterprise",
-      "normalizedTitle": "applied ai engineer, enterprise",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer on our Enterprise team, your role is to guide some of Germany's largest businesses to the frontier of AI and help them deploy Claude into their operations, their products, and their ways of working. You will become the go-to Claude Platform specialist and trusted technical advisor for your customers, advising their engineering teams on architecture, agent design, and evaluation, and working with the C-level and senior executives who sponsor these programmes to show the business value Claude can create and help them reach a confident decision to build on Claude.</p> <p>Enterprise deals are different. Procurement cycles are longer, more stakeholders are involved, and success depends on being able to connect the technical work to the outcomes the boardroom cares about. You will be as comfortable advising an engineering team on evaluation and architecture as you are presenting a value case to a CIO or CTO, and you will carry the technical thread across every stage of a multi-quarter engagement. Much of this work happens in German, with German executives and engineering teams, so native or fluent German is essential for the role.</p> <p>You will partner closely with Enterprise Account Executives and Applied AI Architects to take each customer from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude. Once they have decided, you set their systems integration partner up to deliver, agreeing the target architecture and what good looks like, and you stay close as the customer's technical advisor on Claude throughout deployment, while the partner does the build. Working alongside Anthropic's Product and Engineering teams, you will use your knowledge of the Claude Platform to advise on evaluation, recommend architectures that meet enterprise security and scale requirements, and create the technical and business resources that help large organisations succeed with Claude.</p> <h2><strong>Responsibilities</strong></h2> <ul> <li>Partner with Enterprise Account Executives and Applied AI Architects to take enterprise customers in Germany from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude</li> <li>Lead the technical side of each opportunity through to that decision, and remain the customer's technical advisor on Claude as they deploy</li> <li>Set customers and their systems integration partners up to deliver: agree the target architecture, define what good looks like, and stay on hand to advise the delivery team as the build progresses</li> <li>Guide enterprise customers to the frontier of AI, advising them on how to deploy Claude into their operations, their products, and their ways of working</li> <li>Help customer engineering teams see how they would build on Claude, covering architecture, agent design and evaluation, so they can make a confident decision</li> <li>Build and present the business value case for Claude with C-level and senior executives, in German and English, linking technical capabilities to measurable outcomes such as cost, revenue, risk, and time to market</li> <li>Guide customers through long, multi-stakeholder procurement and adoption cycles, including technical evaluations, proofs of concept, security and architecture reviews, and a clear path to production</li> <li>Work with Account Executives on account strategy, deal qualification, and executive engagement plans, and with Applied AI Architects to keep context and continuity across every engagement</li> <li>Run executive briefings, technical workshops, and enablement sessions for both leadership and engineering audiences</li> <li>Navigate enterprise requirements around security, compliance, data residency, and governance, working with Anthropic's internal teams where needed</li> <li>Identify patterns across enterprise engagements and feed insights back to Product, Engineering, and the wider Applied AI team</li> <li>Travel to customer sites across Germany for executive meetings, workshops, and relationship building</li> </ul> <h2><strong>You may be a good fit if you have</strong></h2> <ul> <li>Native or fluent German, written and spoken, as you will work day to day with German enterprise customers at both executive and engineering level</li> <li>6+ years of experience as a Software Engineer, Solutions Architect, Forward Deployed Engineer, or technical founder</li> <li>Experience in a pre-sales or technical advisory role selling into large enterprises, ideally in the German market, including scoping and designing complex solutions</li> <li>Experience with value-based selling, meaning you can build a business case, quantify impact, and present it to senior decision makers</li> <li>Comfort presenting to, and building relationships with, C-level and VP-level stakeholders</li> <li>Experience owning the technical win in enterprise deals: evaluations, proofs of concept and technical due diligence with engineering, security, legal and procurement teams</li> <li>Production experience with LLM-powered applications, including prompting, context engineering, agent architectures, evaluation frameworks, and deployment at scale</li> <li>A hands-on engineering background, including building and deploying production applications, so you can relate to engineering leaders and their teams</li> <li>Familiarity with enterprise security, compliance, and architecture requirements, and experience working through them with customer teams</li> <li>The ability to explain complex AI concepts clearly to both technical and executive audiences, and to move between industries such as financial services, healthcare, retail, and manufacturing</li> <li>A passion for making powerful technology safe and beneficial</li> </ul><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "llm",
-        "responsible-ai"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-08-19T11:20:58-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
-      "status": "active",
-      "contentFingerprint": "bbd96bc70a71fb9442dcb09d1307295304700a128523d4332500adca949f097a",
-      "intelligence": {
-        "jobId": "greenhouse:5390795008",
         "matchScore": 46,
         "analysisMode": "e5",
         "componentScores": {
@@ -2105,7 +2112,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2138,7 +2145,7 @@
       "constraints": [],
       "publishedAt": "2026-11-16T16:28:41-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "dbbf7b7ac277c86fd7bb179f78fd34167d713a632feacf1b7a431a3ea56f86e4",
       "intelligence": {
@@ -2167,7 +2174,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2200,7 +2207,7 @@
       "constraints": [],
       "publishedAt": "2026-08-20T09:01:59-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "cddc3c051dfbf68ec56bdf0e8965c1a371dbb261c65fa0643c54cf83b88b2a13",
       "intelligence": {
@@ -2229,7 +2236,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2262,7 +2269,7 @@
       "constraints": [],
       "publishedAt": "2025-11-07T17:47:14-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "9031748e76667956a6ee1bf3656ed9c72e5b232b84559c9a7d16f0133be3fc70",
       "intelligence": {
@@ -2291,7 +2298,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2324,7 +2331,7 @@
       "constraints": [],
       "publishedAt": "2026-10-15T18:47:12-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "834adb13df2b52168312c527bd8c6b3aa1d4d7031d60363e6fe569a63b7511c3",
       "intelligence": {
@@ -2353,7 +2360,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2386,7 +2393,7 @@
       "constraints": [],
       "publishedAt": "2026-04-28T03:53:55-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "d11f3584b307e272d66017da7048744b994deb062b5e022dbcb6bf9890ef3c7a",
       "intelligence": {
@@ -2415,7 +2422,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2448,7 +2455,7 @@
       "constraints": [],
       "publishedAt": "2026-06-12T16:17:38-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "57c3fc5bacc66ccf0c95296940df63237114f2febda6ad995d2dc9f7213fc5b0",
       "intelligence": {
@@ -2477,7 +2484,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2513,7 +2520,7 @@
       "constraints": [],
       "publishedAt": "2026-10-06T20:00:19-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "a4d38922d50a33fc136ebf18495cd28e1a5286b6db34ddcce4aefdd2babd2373",
       "intelligence": {
@@ -2550,7 +2557,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2583,7 +2590,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T19:41:06-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "c0f64f13f10face7240b75f2714bc56cbe4a8ac1a94c1c4a2bfa347d3c3b1468",
       "intelligence": {
@@ -2612,7 +2619,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2646,7 +2653,7 @@
       "constraints": [],
       "publishedAt": "2026-09-23T05:01:26-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "fb4e17a6b8dff1af2cdbe65593ffacda0d6311b0f6a7377419f0aa7399f07ab5",
       "intelligence": {
@@ -2676,7 +2683,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2709,7 +2716,7 @@
       "constraints": [],
       "publishedAt": "2026-10-13T07:46:09-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b29d3ea23f327d6f93a2932c89ac34ccf9c55dfaa9e50f513a421aa4846b5016",
       "intelligence": {
@@ -2738,7 +2745,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2774,7 +2781,7 @@
       "constraints": [],
       "publishedAt": "2026-05-20T18:53:11-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b0f750b7aa41187b2405aa6c5801304625886a25abc631b6c720cbd2c8b481e6",
       "intelligence": {
@@ -2811,7 +2818,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2844,7 +2851,7 @@
       "constraints": [],
       "publishedAt": "2026-10-15T18:50:02-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "eeca01b50e4d3250bc962c360a8cad455e218dfa77bb2b5d1e10dd3b203371d5",
       "intelligence": {
@@ -2873,7 +2880,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2909,7 +2916,7 @@
       "constraints": [],
       "publishedAt": "2026-06-08T16:10:07-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "083577bb2c2c74b5b3088b2045376d3afa73645775600b96f75e9f3308891683",
       "intelligence": {
@@ -2946,7 +2953,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2983,7 +2990,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:53:28-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "710486f74c5ba456667c31a4ee6b189d2a9bbe3031882ff2e66058a1e6329b9c",
       "intelligence": {
@@ -3021,7 +3028,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3057,7 +3064,7 @@
       "constraints": [],
       "publishedAt": "2026-10-05T14:08:14-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "2e7b5a970b72c7713adbc6d0602e2a4e0c3f38f65fc6e49b112ddcd6ed6f84d5",
       "intelligence": {
@@ -3094,7 +3101,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3128,7 +3135,7 @@
       "constraints": [],
       "publishedAt": "2026-11-18T11:26:55-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "a1802bbbb72562b3fdef3ea134f37e22ef29c774b05d36c5c29864793e366e54",
       "intelligence": {
@@ -3158,7 +3165,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3193,7 +3200,7 @@
       "constraints": [],
       "publishedAt": "2026-08-25T18:59:04-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "9891698147f922bb154f50934307d9053f775527caa4949c21b01ec194c03643",
       "intelligence": {
@@ -3224,7 +3231,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3259,7 +3266,7 @@
       "constraints": [],
       "publishedAt": "2026-01-08T15:47:40-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-04T10:17:17.418Z",
+      "fetchedAt": "2026-12-04T20:48:54.102Z",
       "status": "active",
       "contentFingerprint": "b56ebf81a142650d27fc0c023064721001d61ca4c73bcb979d2f64baa0a25350",
       "intelligence": {
@@ -3290,7 +3297,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-04T10:17:17.036Z",
+        "analyzedAt": "2026-12-04T20:48:53.712Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     }
