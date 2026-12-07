@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-07T08:03:39.910Z",
-  "dataRevision": "b5e00f6d88f27922bdd34e2cc8dc13c1e45105b290b789eadc8ac1ea723f5560",
+  "snapshotAt": "2026-12-07T21:52:44.259Z",
+  "dataRevision": "ff2ea9dcb842839f4f103c5b7edaaedace6954d163c76764af10db3862632a2b",
   "sourceHealth": [
     {
       "sourceId": "anthropic-greenhouse",
       "company": "Anthropic",
       "status": "ok",
-      "fetchedAt": "2026-12-07T08:03:39.910Z",
-      "jobCount": 665,
+      "fetchedAt": "2026-12-07T21:52:44.259Z",
+      "jobCount": 674,
       "message": "Reviewed source contract valid"
     },
     {
       "sourceId": "binance-lever",
       "company": "Binance",
       "status": "ok",
-      "fetchedAt": "2026-12-07T08:03:39.910Z",
+      "fetchedAt": "2026-12-07T21:52:44.259Z",
       "jobCount": 4,
       "message": "Reviewed source contract valid"
     }
@@ -109,7 +109,7 @@
       "constraints": [],
       "publishedAt": "2026-07-16T17:26:57-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "8232bf579f0a99aa06bc63a25eef02c7a5650f0e325edc8eaf3f509d41543eb4",
       "intelligence": {
@@ -142,7 +142,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -177,7 +177,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:48:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "cd16ef8ba2640c4fcfc01a434b3ddd43f1817ce810d056a694f1265bf1be5bdf",
       "intelligence": {
@@ -218,7 +218,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -250,7 +250,7 @@
       "constraints": [],
       "publishedAt": "2024-04-22T12:52:37-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "8adbb630d50d752af69e4f695f1aa46824914eca10b6c041dcafa2dddc09d429",
       "intelligence": {
@@ -277,7 +277,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -312,7 +312,7 @@
       "constraints": [],
       "publishedAt": "2026-08-14T19:48:45-04:00",
       "updatedAt": "2026-12-04T07:07:54-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "32d21951200ad71798d26ce7c20f1cf52e8ac5f6bc348d68c32b9e27252bc44a",
       "intelligence": {
@@ -353,7 +353,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -388,7 +388,7 @@
       "constraints": [],
       "publishedAt": "2026-10-25T20:37:52-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "03633a7afab00b05132b7769a98492c1af3d2c7ec232b7e4bbba6efeccd40b88",
       "intelligence": {
@@ -429,7 +429,73 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5198074008",
+      "source": "greenhouse",
+      "sourceJobId": "5198074008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+      "company": "Anthropic",
+      "title": "Research Engineer, Machine Learning (RL Velocity)",
+      "normalizedTitle": "research engineer, machine learning (rl velocity)",
+      "roleFamily": "ai-engineering",
+      "locations": [
+        "London, UK"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"heading\"><strong>About the role</strong></h2> <p>The RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run.</p> <h2 class=\"heading\"><strong>Responsibilities</strong></h2> <ul> <li>Build and improve the RL training infrastructure that researchers depend on day-to-day</li> <li>Identify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed</li> <li>Partner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster</li> <li>Own the reliability and performance of research runs end-to-end</li> <li>Contribute to design decisions that shape how Anthropic does RL at scale</li> </ul> <h2 class=\"heading\"><strong>You may be a good fit if you</strong></h2> <ul> <li>Have strong software engineering fundamentals and a track record of building performant, reliable systems</li> <li>Have worked on ML infrastructure, distributed systems, or research tooling</li> <li>Care about enabling other people's work and find leverage through platforms rather than individual experiments</li> <li>Are comfortable operating across the stack, from low-level performance work to RL algorithms</li> <li>Have a bias toward shipping and iterating quickly, with a mix of high agency and low ego</li> </ul> <h2 class=\"heading\"><strong>Strong candidates may also have</strong></h2> <ul> <li>Experience with large-scale distributed training (RL, pre-training, or post-training)</li> <li>Familiarity with JAX, PyTorch, or similar ML frameworks</li> <li>A track record of operating at the edge of research and infra in a fast-moving environment</li> </ul> <p><strong>Deadline to apply: </strong>None. Applications will be reviewed on a rolling basis.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£370,000</span><span class=\"divider\">&mdash;</span><span>£630,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "machine-learning",
+        "responsible-ai"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-04-23T10:43:13-04:00",
+      "updatedAt": "2026-12-01T13:29:50-05:00",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
+      "status": "active",
+      "contentFingerprint": "b6d55b1bdff3d4735a226693d2bb7d560dd8a560dfbf2702834ad2b3f018b22b",
+      "intelligence": {
+        "jobId": "greenhouse:5198074008",
+        "matchScore": 69,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 79,
+          "evidence": 86,
+          "semantic": 39,
+          "adjacency": 66,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-nlp",
+            "requirement": "岗位技能要求：machine learning",
+            "score": 95
+          },
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：machine learning ↔ 岗位文本归一化",
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -462,7 +528,7 @@
       "constraints": [],
       "publishedAt": "2026-04-23T10:35:36-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "8d1b01b29fa5d59fb9d1eead5715b850a8825cdaff3eecb3e0d7b7d93a017145",
       "intelligence": {
@@ -472,7 +538,7 @@
         "componentScores": {
           "skill": 79,
           "evidence": 86,
-          "semantic": 39,
+          "semantic": 41,
           "adjacency": 66,
           "constraints": 50
         },
@@ -495,7 +561,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -530,7 +596,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:45:44-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "067457e5b5635770a3081e07993c3c76ee435dcc4bf06264805ca6fb3d9b380d",
       "intelligence": {
@@ -571,7 +637,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -604,7 +670,7 @@
       "constraints": [],
       "publishedAt": "2025-10-10T13:58:48-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "4c0ac6c0b6c09da3a62e4d909d83711451d19df54fe3dc3a1f9dc1e56d69f5ee",
       "intelligence": {
@@ -614,7 +680,7 @@
         "componentScores": {
           "skill": 79,
           "evidence": 86,
-          "semantic": 22,
+          "semantic": 24,
           "adjacency": 94,
           "constraints": 50
         },
@@ -637,73 +703,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5198074008",
-      "source": "greenhouse",
-      "sourceJobId": "5198074008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-      "company": "Anthropic",
-      "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "normalizedTitle": "research engineer, machine learning (rl velocity)",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "London, UK"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"heading\"><strong>About the role</strong></h2> <p>The RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run.</p> <h2 class=\"heading\"><strong>Responsibilities</strong></h2> <ul> <li>Build and improve the RL training infrastructure that researchers depend on day-to-day</li> <li>Identify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed</li> <li>Partner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster</li> <li>Own the reliability and performance of research runs end-to-end</li> <li>Contribute to design decisions that shape how Anthropic does RL at scale</li> </ul> <h2 class=\"heading\"><strong>You may be a good fit if you</strong></h2> <ul> <li>Have strong software engineering fundamentals and a track record of building performant, reliable systems</li> <li>Have worked on ML infrastructure, distributed systems, or research tooling</li> <li>Care about enabling other people's work and find leverage through platforms rather than individual experiments</li> <li>Are comfortable operating across the stack, from low-level performance work to RL algorithms</li> <li>Have a bias toward shipping and iterating quickly, with a mix of high agency and low ego</li> </ul> <h2 class=\"heading\"><strong>Strong candidates may also have</strong></h2> <ul> <li>Experience with large-scale distributed training (RL, pre-training, or post-training)</li> <li>Familiarity with JAX, PyTorch, or similar ML frameworks</li> <li>A track record of operating at the edge of research and infra in a fast-moving environment</li> </ul> <p><strong>Deadline to apply: </strong>None. Applications will be reviewed on a rolling basis.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£370,000</span><span class=\"divider\">&mdash;</span><span>£630,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "machine-learning",
-        "responsible-ai"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-04-23T10:43:13-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
-      "status": "active",
-      "contentFingerprint": "b6d55b1bdff3d4735a226693d2bb7d560dd8a560dfbf2702834ad2b3f018b22b",
-      "intelligence": {
-        "jobId": "greenhouse:5198074008",
-        "matchScore": 68,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 79,
-          "evidence": 86,
-          "semantic": 37,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-nlp",
-            "requirement": "岗位技能要求：machine learning",
-            "score": 95
-          },
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：machine learning ↔ 岗位文本归一化",
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -738,7 +738,7 @@
       "constraints": [],
       "publishedAt": "2026-01-13T23:54:46-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "d99818b5a345e60c1c570acca373e19b94f4baf4f142f3879ffc2a25669a207f",
       "intelligence": {
@@ -779,7 +779,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -814,7 +814,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T12:22:17-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "b5d6b276b4bb8e0725d1793820cdfde14b169f452951ff99bf014d770c9b5a17",
       "intelligence": {
@@ -855,7 +855,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -891,7 +891,7 @@
       "constraints": [],
       "publishedAt": "2025-03-31T14:08:49-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "3196408abf2df3ca1e05b0cdf66160f75241162dc12d6b468672e08ee72aca3d",
       "intelligence": {
@@ -933,7 +933,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -969,7 +969,7 @@
       "constraints": [],
       "publishedAt": "2025-04-14T16:30:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "893e54916f38900f8f05cd745262e6307c6e08ca0553881338195eed3610872c",
       "intelligence": {
@@ -1011,7 +1011,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1045,7 +1045,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T13:52:27-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "f34b2dbe265ff7dca47a56dc68e3356a037a2f0a004d128c4d0ab1e6916fae66",
       "intelligence": {
@@ -1080,7 +1080,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1116,7 +1116,7 @@
       "constraints": [],
       "publishedAt": "2026-06-02T18:08:52-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "e524559b1762427e282d10078b9cda228de2218ac534a6bc512b073921008872",
       "intelligence": {
@@ -1158,7 +1158,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1194,7 +1194,7 @@
       "constraints": [],
       "publishedAt": "2026-07-22T14:09:36-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "f56781b2aa4fbf0c759d6419642c78125ea0b2b0a7985aeee29535770f3a6049",
       "intelligence": {
@@ -1236,7 +1236,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1270,7 +1270,7 @@
       "constraints": [],
       "publishedAt": "2026-06-30T13:39:33-04:00",
       "updatedAt": "2026-12-04T15:12:34-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "f50e76622d39ccb9bcaa96a6ab55e6e2a45b53954668454a2ca8fcac2c0f2006",
       "intelligence": {
@@ -1305,7 +1305,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1339,7 +1339,7 @@
       "constraints": [],
       "publishedAt": "2026-09-01T12:25:46-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "72e1a457c6223ab285a3a65c9728d89a18fea629badab0b59934620326aa4857",
       "intelligence": {
@@ -1374,7 +1374,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1407,7 +1407,7 @@
       "constraints": [],
       "publishedAt": "2026-09-29T15:03:37-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "982d147db3ddbdf0b1958098339f82e065963696d04ecb978939d6b38fcb2f07",
       "intelligence": {
@@ -1436,76 +1436,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5419869008",
-      "source": "greenhouse",
-      "sourceJobId": "5419869008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5419869008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
-      "company": "Anthropic",
-      "title": "Staff+ Software Engineer, ML Inference Path",
-      "normalizedTitle": "staff+ software engineer, ml inference path",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3><strong>About the role:</strong></h3> <p>The Safeguards ML Inference Path team designs, builds, and operates the production infrastructure that powers Claude's ML based safety systems. We collaborate closely with safety researchers and inference engineers to bring new classifiers and novel classes of ML defenses to production. We own the research → production transfer of new safety technologies that is on the critical path for every Claude model launch. And we build for scale: serving thousands of ML classifiers, for all requests on the token generation path, and for every platform Claude runs on -- 1P, Bedrock, Vertex, and beyond.</p> <p>We’re growing the team and looking for engineers who have deep expertise in productionizing ML systems. You'll work at the intersection of machine learning, large-scale distributed systems, and AI safety, developing the platforms and tools that enable our safeguards to operate reliably at scale. And your tooling and infrastructure will be used for every model launch, which are becoming more complex, and more frequent.</p> <h3><strong>Responsibilities:</strong></h3> <ul> <li>Design and build scalable ML infrastructure to support real-time safety deployments across our classifier and model ecosystem</li> <li>Build monitoring and observability tools to track classifier performance, data quality, and system health for safety-critical applications</li> <li>Collaborate with research teams to productionize safety research, translating experimental safety techniques into robust, scalable systems</li> <li>Optimize inference latency and throughput for real-time safety evaluations while maintaining high reliability standards</li> <li>Implement automated testing, deployment, and rollback systems for ML models in production safety applications</li> <li>Partner with Safeguards, Security, and Alignment teams to understand requirements and deliver infrastructure that meets safety and production needs</li> <li>Contribute to the development of internal tools and frameworks that accelerate safety research and deployment</li> </ul> <h3><strong>You may be a good fit if you:</strong></h3> <ul> <li>Are proficient in Python and have experience with ML frameworks like PyTorch, TensorFlow, or JAX</li> <li>Understand distributed systems principles and have built systems that handle high-throughput, low-latency workloads</li> <li>Have built automated or self-service deployment pipelines and eval infrastructure allowing researchers to roll out classifiers and models independently</li> <li>Have implemented A/B testing frameworks and experimentation infrastructure for ML systems</li> <li>Are results-oriented, with a bias towards reliability and impact in safety-critical systems</li> <li>Enjoy collaborating with researchers and translating cutting-edge research into production systems</li> <li>Care deeply about AI safety and the societal impacts of your work</li> </ul> <h2><strong>Strong candidates may also have experience with:</strong></h2> <ul> <li>Have 5+ years of experience building production ML infrastructure, ideally in safety-critical domains like fraud detection, content moderation, or risk assessment</li> <li>Working with large language models and modern transformer architectures</li> <li>Developing monitoring and alerting systems for ML model performance and data drift</li> <li>Experience in trust &amp; safety, fraud prevention, or content moderation domains</li> <li>Knowledge of privacy-preserving ML techniques and compliance requirements</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>$320,000</span><span class=\"divider\">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "machine-learning",
-        "responsible-ai",
-        "python"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-09-09T15:19:17-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
-      "status": "active",
-      "contentFingerprint": "56569e4d0708e3ae4a6c1d43a3734b88e473ab1ed94be6761f6caa4ea707b2d4",
-      "intelligence": {
-        "jobId": "greenhouse:5419869008",
-        "matchScore": 53,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 53,
-          "evidence": 57,
-          "semantic": 41,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-nlp",
-            "requirement": "岗位技能要求：machine learning",
-            "score": 95
-          },
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：machine learning ↔ 岗位文本归一化",
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [
-          "待补证据：python"
-        ],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1539,17 +1470,17 @@
       "constraints": [],
       "publishedAt": "2026-11-21T07:52:27-05:00",
       "updatedAt": "2026-12-04T05:00:37-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "f75a8cf12798d4d4cc9dfd933d00a70fbec905dbca2763c581840fb6e13f2dd2",
       "intelligence": {
         "jobId": "greenhouse:5489567008",
-        "matchScore": 53,
+        "matchScore": 54,
         "analysisMode": "e5",
         "componentScores": {
           "skill": 53,
           "evidence": 57,
-          "semantic": 30,
+          "semantic": 33,
           "adjacency": 94,
           "constraints": 50
         },
@@ -1574,7 +1505,76 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5419869008",
+      "source": "greenhouse",
+      "sourceJobId": "5419869008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5419869008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, ML Inference Path",
+      "normalizedTitle": "staff+ software engineer, ml inference path",
+      "roleFamily": "ai-engineering",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3><strong>About the role:</strong></h3> <p>The Safeguards ML Inference Path team designs, builds, and operates the production infrastructure that powers Claude's ML based safety systems. We collaborate closely with safety researchers and inference engineers to bring new classifiers and novel classes of ML defenses to production. We own the research → production transfer of new safety technologies that is on the critical path for every Claude model launch. And we build for scale: serving thousands of ML classifiers, for all requests on the token generation path, and for every platform Claude runs on -- 1P, Bedrock, Vertex, and beyond.</p> <p>We’re growing the team and looking for engineers who have deep expertise in productionizing ML systems. You'll work at the intersection of machine learning, large-scale distributed systems, and AI safety, developing the platforms and tools that enable our safeguards to operate reliably at scale. And your tooling and infrastructure will be used for every model launch, which are becoming more complex, and more frequent.</p> <h3><strong>Responsibilities:</strong></h3> <ul> <li>Design and build scalable ML infrastructure to support real-time safety deployments across our classifier and model ecosystem</li> <li>Build monitoring and observability tools to track classifier performance, data quality, and system health for safety-critical applications</li> <li>Collaborate with research teams to productionize safety research, translating experimental safety techniques into robust, scalable systems</li> <li>Optimize inference latency and throughput for real-time safety evaluations while maintaining high reliability standards</li> <li>Implement automated testing, deployment, and rollback systems for ML models in production safety applications</li> <li>Partner with Safeguards, Security, and Alignment teams to understand requirements and deliver infrastructure that meets safety and production needs</li> <li>Contribute to the development of internal tools and frameworks that accelerate safety research and deployment</li> </ul> <h3><strong>You may be a good fit if you:</strong></h3> <ul> <li>Are proficient in Python and have experience with ML frameworks like PyTorch, TensorFlow, or JAX</li> <li>Understand distributed systems principles and have built systems that handle high-throughput, low-latency workloads</li> <li>Have built automated or self-service deployment pipelines and eval infrastructure allowing researchers to roll out classifiers and models independently</li> <li>Have implemented A/B testing frameworks and experimentation infrastructure for ML systems</li> <li>Are results-oriented, with a bias towards reliability and impact in safety-critical systems</li> <li>Enjoy collaborating with researchers and translating cutting-edge research into production systems</li> <li>Care deeply about AI safety and the societal impacts of your work</li> </ul> <h2><strong>Strong candidates may also have experience with:</strong></h2> <ul> <li>Have 5+ years of experience building production ML infrastructure, ideally in safety-critical domains like fraud detection, content moderation, or risk assessment</li> <li>Working with large language models and modern transformer architectures</li> <li>Developing monitoring and alerting systems for ML model performance and data drift</li> <li>Experience in trust &amp; safety, fraud prevention, or content moderation domains</li> <li>Knowledge of privacy-preserving ML techniques and compliance requirements</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>$320,000</span><span class=\"divider\">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "machine-learning",
+        "responsible-ai",
+        "python"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-09-09T15:19:17-04:00",
+      "updatedAt": "2026-12-01T13:29:50-05:00",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
+      "status": "active",
+      "contentFingerprint": "56569e4d0708e3ae4a6c1d43a3734b88e473ab1ed94be6761f6caa4ea707b2d4",
+      "intelligence": {
+        "jobId": "greenhouse:5419869008",
+        "matchScore": 53,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 53,
+          "evidence": 57,
+          "semantic": 43,
+          "adjacency": 66,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-nlp",
+            "requirement": "岗位技能要求：machine learning",
+            "score": 95
+          },
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：machine learning ↔ 岗位文本归一化",
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [
+          "待补证据：python"
+        ],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1607,7 +1607,7 @@
       "constraints": [],
       "publishedAt": "2026-02-12T03:43:42-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "751fe47ee2e950a160b6d9bc4fc7cff236c96ae2f272611ebf3acb85b0b72bb6",
       "intelligence": {
@@ -1636,7 +1636,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1671,7 +1671,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T16:39:21-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "d911f93c72d900b6fe6cfc79866456cb62826cc43d4aa52c915e279c0a0c1de7",
       "intelligence": {
@@ -1707,7 +1707,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1742,7 +1742,7 @@
       "constraints": [],
       "publishedAt": "2026-02-11T12:34:39-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "7e0e8756934210fa0b405926ee8b3e20f2a3bb4d5c69e8c007ead37f16ebff4a",
       "intelligence": {
@@ -1778,7 +1778,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1814,7 +1814,7 @@
       "constraints": [],
       "publishedAt": "2026-08-17T15:13:40-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "491ec7d7a3c9bedbb1ca34801621f36eb09502893bd49cc91ab64ccf056e2009",
       "intelligence": {
@@ -1851,7 +1851,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1884,7 +1884,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T22:57:03-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "dc8df1bf8f1169ece04694b82fc11a139244625ff316af3173afa3ca0965619b",
       "intelligence": {
@@ -1913,7 +1913,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1950,7 +1950,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:52:20-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "b374918719f9780a630705ea2548bb43096c83471e6f857a694b7cd279c940bb",
       "intelligence": {
@@ -1988,7 +1988,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2021,7 +2021,7 @@
       "constraints": [],
       "publishedAt": "2026-09-04T11:26:23-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "fb00103968e424a0b73a1dac49b34ba478bff5331db15d8a404fc6764c240b2a",
       "intelligence": {
@@ -2050,7 +2050,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2083,7 +2083,7 @@
       "constraints": [],
       "publishedAt": "2026-10-06T16:06:00-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "a5549d8ff99ed61bf5e132251c9d973305bdb4018a91d379762068470b6212c6",
       "intelligence": {
@@ -2112,7 +2112,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2145,7 +2145,7 @@
       "constraints": [],
       "publishedAt": "2026-11-16T16:28:41-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "dbbf7b7ac277c86fd7bb179f78fd34167d713a632feacf1b7a431a3ea56f86e4",
       "intelligence": {
@@ -2174,69 +2174,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5390754008",
-      "source": "greenhouse",
-      "sourceJobId": "5390754008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5390754008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Enterprise",
-      "normalizedTitle": "applied ai engineer, enterprise",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "Paris, France"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">À propos du poste</h3> <p class=\"font-claude-response-body break-words whitespace-normal\">En tant qu'ingénieur·e en IA appliquée au sein de notre équipe Entreprise, votre rôle est de guider certaines des plus grandes entreprises de France vers la frontière de l'IA et de les aider à déployer Claude dans leurs opérations, leurs produits et leurs méthodes de travail. Vous deviendrez le·la spécialiste incontournable de la plateforme Claude et le·la conseiller·ère technique de confiance de vos clients, en conseillant leurs équipes d'ingénierie sur l'architecture, la conception d'agents et l'évaluation, et en travaillant avec les dirigeants et les cadres supérieurs qui sponsorisent ces programmes pour démontrer la valeur ajoutée de Claude et les aider à prendre une décision éclairée quant à l'adoption de Claude.</p> <p class=\"font-claude-response-body break-words whitespace-normal\">Les transactions avec les entreprises sont différentes. Les cycles d'approvisionnement sont plus longs, davantage de parties prenantes sont impliquées, et la réussite dépend de la capacité à relier le travail technique aux résultats qui importent pour le conseil d'administration. Vous serez tout aussi à l'aise pour conseiller une équipe d'ingénierie sur l'évaluation et l'architecture que pour présenter un dossier de valeur à un CIO ou un CTO, et vous porterez le fil technique à travers chaque étape d'un engagement s'étalant sur plusieurs trimestres.</p> <p class=\"font-claude-response-body break-words whitespace-normal\">Une grande partie de ce travail se déroule en français, avec des cadres dirigeants et des équipes d'ingénierie françaises, c'est pourquoi un français natif ou courant est essentiel pour ce poste. Vous travaillerez en étroite collaboration avec les responsables de comptes Entreprise et les architectes IA appliquée pour accompagner chaque client depuis la première conversation, à travers l'évaluation technique, la création de valeur et les achats, jusqu'à la décision de développer sur Claude. Une fois leur décision prise, vous préparerez leur partenaire d'intégration système à assurer la mise en œuvre, en définissant ensemble l'architecture cible et les critères de réussite, et vous resterez proche du client en tant que conseiller·ère technique sur Claude pendant tout le déploiement, tandis que le partenaire se chargera de la construction. En travaillant aux côtés des équipes Produit et Ingénierie d'Anthropic, vous mettrez à profit votre connaissance de la plateforme Claude pour conseiller sur l'évaluation, recommander des architectures répondant aux exigences de sécurité et d'échelle des entreprises, et créer les ressources techniques et commerciales qui aident les grandes organisations à réussir avec Claude.</p> <h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">Responsabilités</h3> <ul class=\"[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3 print:block print:space-y-1\"> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Travailler en partenariat avec les responsables de comptes et les architectes en IA appliquée pour accompagner les clients entreprises en France depuis le premier échange jusqu'à la décision d'adopter Claude, en passant par l'évaluation technique, la validation de la valeur et le processus d'achat</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Piloter le volet technique de chaque opportunité jusqu'à cette décision, et rester le·la conseiller·ère technique du client sur Claude pendant son déploiement</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Préparer les clients et leurs partenaires d'intégration de systèmes à assurer la livraison : convenir de l'architecture cible, définir les critères de réussite, et rester disponible pour conseiller l'équipe de livraison au fur et à mesure de l'avancement de la construction</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Guider les clients grandes entreprises vers l'avant-garde de l'IA, en les conseillant sur la manière de déployer Claude dans leurs opérations, leurs produits et leurs méthodes de travail</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Aider les équipes d'ingénierie des clients à voir comment elles pourraient développer sur Claude, en couvrant l'architecture, la conception d'agents et l'évaluation, afin qu'elles puissent prendre une décision en toute confiance</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Élaborer et présenter le dossier de valeur commerciale de Claude auprès des dirigeants et des cadres supérieurs, en français et en anglais, en associant les capacités techniques à des résultats mesurables tels que les coûts, les revenus, les risques et le délai de mise sur le marché</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Guider les clients à travers de longs cycles d'approvisionnement et d'adoption impliquant de multiples parties prenantes, notamment les évaluations techniques, les preuves de concept, les revues de sécurité et d'architecture, jusqu'à la définition d'une feuille de route claire vers la mise en production</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Travailler avec les responsables de comptes sur la stratégie de compte, la qualification des opportunités commerciales et les plans d'engagement des dirigeants, et avec les architectes en IA appliquée pour assurer la continuité et le partage du contexte à travers chaque engagement</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Organiser des briefings exécutifs, des ateliers techniques et des sessions de formation destinés à la fois aux dirigeants et aux équipes d'ingénierie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Naviguer au sein des exigences de l'entreprise en matière de sécurité, de conformité, de résidence des données et de gouvernance, en collaborant avec les équipes internes d'Anthropic si nécessaire</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Identifier les modèles à travers les engagements auprès des entreprises et transmettre les informations aux équipes Produit, Ingénierie et à l'équipe IA appliquée élargie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Se rendre sur les sites des clients en France pour des réunions de direction, des ateliers et l'établissement de relations</li> </ul> <h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">Vous conviendrez particulièrement si vous avez</h3> <ul class=\"[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3 print:block print:space-y-1\"> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Le français comme langue maternelle ou courant, écrit et parlé, car vous travaillerez au quotidien avec des clients entreprises français, aussi bien au niveau des dirigeants qu'au niveau ingénierie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Plus de 6 ans d'expérience en tant qu'ingénieur·e logiciel, architecte de solutions, ingénieur·e en déploiement avancé ou fondateur·rice technique</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans un poste d'avant-vente ou de conseil technique auprès de grandes entreprises, idéalement sur le marché français, y compris la définition du périmètre et la conception de solutions complexes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans la vente basée sur la valeur, ce qui signifie que vous êtes en mesure d'élaborer un dossier commercial, de quantifier l'impact et de le présenter à des décideurs de haut niveau</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">L'aisance à présenter et à établir des relations avec des parties prenantes de niveau C et VP</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans la prise en charge de la réussite technique des transactions avec les entreprises : évaluations, preuves de concept et audits techniques préalables avec les équipes d'ingénierie, de sécurité, juridique et des achats</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience en production avec des applications propulsées par des LLM, incluant le prompting, l'ingénierie du contexte, les architectures d'agents, les cadres d'évaluation et le déploiement à grande échelle</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience pratique en ingénierie, incluant la conception et le déploiement d'applications en production, afin de pouvoir échanger avec les responsables techniques et leurs équipes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une familiarité avec les exigences en matière de sécurité, de conformité et d'architecture d'entreprise, et une expérience dans la résolution de ces problématiques avec les équipes clientes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">La capacité à expliquer clairement des concepts complexes d'IA à des publics techniques et dirigeants, et à naviguer entre des secteurs tels que les services financiers, les soins de santé, le commerce de détail et l'industrie manufacturière</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Un intérêt marqué pour la mise en place de technologies puissantes sûres et bénéfiques</li> </ul> <h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer on our Enterprise team, your role is to guide some of France's largest businesses to the frontier of AI and help them deploy Claude into their operations, their products, and their ways of working. You will become the go-to Claude Platform specialist and trusted technical advisor for your customers, advising their engineering teams on architecture, agent design, and evaluation, and working with the C-level and senior executives who sponsor these programmes to show the business value Claude can create and help them reach a confident decision to build on Claude.</p> <p>Enterprise deals are different. Procurement cycles are longer, more stakeholders are involved, and success depends on being able to connect the technical work to the outcomes the boardroom cares about. You will be as comfortable advising an engineering team on evaluation and architecture as you are presenting a value case to a CIO or CTO, and you will carry the technical thread across every stage of a multi-quarter engagement. Much of this work happens in French, with French executives and engineering teams, so native or fluent French is essential for the role.</p> <p>You will partner closely with Enterprise Account Executives and Applied AI Architects to take each customer from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude. Once they have decided, you set their systems integration partner up to deliver, agreeing the target architecture and what good looks like, and you stay close as the customer's technical advisor on Claude throughout deployment, while the partner does the build. Working alongside Anthropic's Product and Engineering teams, you will use your knowledge of the Claude Platform to advise on evaluation, recommend architectures that meet enterprise security and scale requirements, and create the technical and business resources that help large organisations succeed with Claude.</p> <h2><strong>Responsibilities</strong></h2> <ul> <li>Partner with Enterprise Account Executives and Applied AI Architects to take enterprise customers in France from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude</li> <li>Lead the technical side of each opportunity through to that decision, and remain the customer's technical advisor on Claude as they deploy</li> <li>Set customers and their systems integration partners up to deliver: agree the target architecture, define what good looks like, and stay on hand to advise the delivery team as the build progresses</li> <li>Guide enterprise customers to the frontier of AI, advising them on how to deploy Claude into their operations, their products, and their ways of working</li> <li>Help customer engineering teams see how they would build on Claude, covering architecture, agent design and evaluation, so they can make a confident decision</li> <li>Build and present the business value case for Claude with C-level and senior executives, in French and English, linking technical capabilities to measurable outcomes such as cost, revenue, risk, and time to market</li> <li>Guide customers through long, multi-stakeholder procurement and adoption cycles, including technical evaluations, proofs of concept, security and architecture reviews, and a clear path to production</li> <li>Work with Account Executives on account strategy, deal qualification, and executive engagement plans, and with Applied AI Architects to keep context and continuity across every engagement</li> <li>Run executive briefings, technical workshops, and enablement sessions for both leadership and engineering audiences</li> <li>Navigate enterprise requirements around security, compliance, data residency, and governance, working with Anthropic's internal teams where needed</li> <li>Identify patterns across enterprise engagements and feed insights back to Product, Engineering, and the wider Applied AI team</li> <li>Travel to customer sites across France for executive meetings, workshops, and relationship building</li> </ul> <h2><strong>You may be a good fit if you have</strong></h2> <ul> <li>Native or fluent French, written and spoken, as you will work day to day with French enterprise customers at both executive and engineering level</li> <li>6+ years of experience as a Software Engineer, Solutions Architect, Forward Deployed Engineer, or technical founder</li> <li>Experience in a pre-sales or technical advisory role selling into large enterprises, ideally in the French market, including scoping and designing complex solutions</li> <li>Experience with value-based selling, meaning you can build a business case, quantify impact, and present it to senior decision makers</li> <li>Comfort presenting to, and building relationships with, C-level and VP-level stakeholders</li> <li>Experience owning the technical win in enterprise deals: evaluations, proofs of concept and technical due diligence with engineering, security, legal and procurement teams</li> <li>Production experience with LLM-powered applications, including prompting, context engineering, agent architectures, evaluation frameworks, and deployment at scale</li> <li>A hands-on engineering background, including building and deploying production applications, so you can relate to engineering leaders and their teams</li> <li>Familiarity with enterprise security, compliance, and architecture requirements, and experience working through them with customer teams</li> <li>The ability to explain complex AI concepts clearly to both technical and executive audiences, and to move between industries such as financial services, healthcare, retail, and manufacturing</li> <li>A passion for making powerful technology safe and beneficial</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>€220.000</span><span class=\"divider\">&mdash;</span><span>€235.000 EUR</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "llm",
-        "responsible-ai"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-08-20T09:01:59-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
-      "status": "active",
-      "contentFingerprint": "cddc3c051dfbf68ec56bdf0e8965c1a371dbb261c65fa0643c54cf83b88b2a13",
-      "intelligence": {
-        "jobId": "greenhouse:5390754008",
-        "matchScore": 43,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 38,
-          "evidence": 38,
-          "semantic": 43,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [
-          "待补证据：llm"
-        ],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2269,7 +2207,7 @@
       "constraints": [],
       "publishedAt": "2025-11-07T17:47:14-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "9031748e76667956a6ee1bf3656ed9c72e5b232b84559c9a7d16f0133be3fc70",
       "intelligence": {
@@ -2279,7 +2217,7 @@
         "componentScores": {
           "skill": 38,
           "evidence": 38,
-          "semantic": 17,
+          "semantic": 20,
           "adjacency": 94,
           "constraints": 50
         },
@@ -2298,7 +2236,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2331,7 +2269,7 @@
       "constraints": [],
       "publishedAt": "2026-10-15T18:47:12-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "834adb13df2b52168312c527bd8c6b3aa1d4d7031d60363e6fe569a63b7511c3",
       "intelligence": {
@@ -2341,7 +2279,7 @@
         "componentScores": {
           "skill": 38,
           "evidence": 38,
-          "semantic": 33,
+          "semantic": 35,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2360,7 +2298,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2393,7 +2331,7 @@
       "constraints": [],
       "publishedAt": "2026-04-28T03:53:55-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "d11f3584b307e272d66017da7048744b994deb062b5e022dbcb6bf9890ef3c7a",
       "intelligence": {
@@ -2403,7 +2341,7 @@
         "componentScores": {
           "skill": 38,
           "evidence": 38,
-          "semantic": 26,
+          "semantic": 28,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2422,7 +2360,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2455,7 +2393,7 @@
       "constraints": [],
       "publishedAt": "2026-06-12T16:17:38-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "57c3fc5bacc66ccf0c95296940df63237114f2febda6ad995d2dc9f7213fc5b0",
       "intelligence": {
@@ -2465,7 +2403,7 @@
         "componentScores": {
           "skill": 38,
           "evidence": 38,
-          "semantic": 28,
+          "semantic": 30,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2484,7 +2422,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2520,17 +2458,17 @@
       "constraints": [],
       "publishedAt": "2026-10-06T20:00:19-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "a4d38922d50a33fc136ebf18495cd28e1a5286b6db34ddcce4aefdd2babd2373",
       "intelligence": {
         "jobId": "greenhouse:5445410008",
-        "matchScore": 38,
+        "matchScore": 39,
         "analysisMode": "e5",
         "componentScores": {
           "skill": 32,
           "evidence": 34,
-          "semantic": 35,
+          "semantic": 37,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2557,7 +2495,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2590,7 +2528,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T19:41:06-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "c0f64f13f10face7240b75f2714bc56cbe4a8ac1a94c1c4a2bfa347d3c3b1468",
       "intelligence": {
@@ -2600,7 +2538,7 @@
         "componentScores": {
           "skill": 38,
           "evidence": 38,
-          "semantic": 12,
+          "semantic": 14,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2619,133 +2557,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5432575008",
-      "source": "greenhouse",
-      "sourceJobId": "5432575008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5432575008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Startups",
-      "normalizedTitle": "applied ai engineer, startups",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "London, UK"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer at Anthropic, you will be a trusted technical advisor helping tech-forward companies build on the Claude Developer Platform as they grow and scale. You'll lead deep technical engagements, partnering directly with engineering teams to help them develop their products on top of Claude - advising on implementation, agent design, and working alongside them to build at the frontier of AI.<br><br>Working closely with Applied AI Architects, Account Executives, and Anthropic's Product and Engineering teams, you'll guide customers through deep technical engagements. You'll leverage your AI engineering expertise to develop custom evaluation frameworks, design scalable architectures, and create the technical resources that enable tech-forward businesses to succeed with Claude.</p> <h3><strong>Responsibilities</strong></h3> <ul> <li> <p>Serve as a deep technical advisor to high-growth, tech-forward companies, working alongside them to build innovative use cases that push the boundaries of AI</p> </li> <li> <p>Work hands-on with customer engineering teams: pair programming, architecture reviews, and code contributions that accelerate their development</p> </li> <li> <p>Develop prototypes and technical documentation—including evaluation suites, AI engineering techniques, and architecture diagrams—that enable customers to build and scale with Claude</p> </li> <li> <p>Collaborate closely with Applied AI Architects to maintain context and continuity across customer engagements</p> </li> <li> <p>Identify patterns across engagements and contribute insights back to Product, Engineering, and the broader Applied AI team</p> </li> <li> <p>Create technical content for developer audiences including documentation, tutorials, and sample code</p> </li> <li> <p>Foster community engagement through hackathons, webinars, technical office hours, and developer-focused events</p> </li> <li> <p>Travel to customer sites for workshops, implementation support, and relationship building</p> </li> </ul> <h3><br><strong>You may be a good fit if you have</strong></h3> <ul> <li> <p>4+ years of experience as a Software Engineer, Forward Deployed Engineer, or technical founder</p> </li> <li> <p>Experience in a customer-facing or pre-sales technical role - partnering with customers to scope, design, and deliver solutions</p> </li> <li> <p>Production experience building LLM-powered applications, including prompting, context engineering, agent architectures, evaluation frameworks, and deployment at scale</p> </li> <li> <p>Strong programming skills with proficiency in Python and experience building production applications</p> </li> <li> <p>Experience working with high-growth, tech-forward companies</p> </li> <li> <p>Ability to context-switch across industries (healthcare, fintech, etc.) and use cases</p> </li> <li> <p>Builder credibility that earns trust with technical founders and engineering leaders - you've shipped products and can speak from experience</p> </li> <li> <p>Strong technical communication skills with the ability to translate complex AI concepts into architectural decisions and actionable implementation plans</p> </li> <li> <p>Experience facilitating technical workshops, hackathons, or developer-focused events</p> </li> <li> <p>Passion for making powerful technology safe and beneficial</p> </li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£225,000</span><span class=\"divider\">&mdash;</span><span>£255,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "llm",
-        "responsible-ai",
-        "python"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-09-23T05:01:26-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
-      "status": "active",
-      "contentFingerprint": "fb4e17a6b8dff1af2cdbe65593ffacda0d6311b0f6a7377419f0aa7399f07ab5",
-      "intelligence": {
-        "jobId": "greenhouse:5432575008",
-        "matchScore": 37,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 25,
-          "evidence": 25,
-          "semantic": 52,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [
-          "待补证据：llm",
-          "待补证据：python"
-        ],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
-        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
-      }
-    },
-    {
-      "id": "greenhouse:5440821008",
-      "source": "greenhouse",
-      "sourceJobId": "5440821008",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
-      "sourceUrls": [
-        "https://job-boards.greenhouse.io/anthropic/jobs/5440821008"
-      ],
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
-      "normalizedTitle": "applied ai engineer, beneficial deployments (lab automation)",
-      "roleFamily": "ai-engineering",
-      "locations": [
-        "London, UK"
-      ],
-      "workplaceType": "hybrid",
-      "language": "en",
-      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Anthropic</strong></p> <p>Anthropic's mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p> <p><strong>About Beneficial Deployments</strong>&nbsp;</p> <p>Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences — focusing on raising the floor for those who need it most.</p> <p><strong>About the Role</strong></p> <p>We're looking for an Applied AI Engineer to join our Beneficial Deployments, Life Sciences team. Our goal is for Claude to close the loop on scientific discovery, and a significant part of this is helping Claude to drive scientific hardware and software. You'll help deploy the Model Hardware Standard (MHS) to labs doing the world’s most important research. You’ll scale what you learn in the field by contributing back to the standard, building scalable assets, and driving associated internal product and research direction.</p> <p><strong>Responsibilities</strong></p> <ul> <li>Work with labs to automate their experiments end-to-end with Claude - from advising, to prototyping, to writing production code.</li> <li>Drive product, engineering and research direction based on field experience - e.g. building evals to measure limitations of our models in the physical world (capabilities and safety), developing new features on MHS, etc.</li> <li>Scale your impact to the long tail of labs through reusable cookbooks, documentation, and other assets.</li> <li>Be an EMEA ambassador for Claude in the lab - you’ll both inspire and build trust with scientific audiences, from small settings to large conferences.</li> <li>This role will require significant travel</li> </ul> <p><strong>You Might Be a Good Fit If You Have</strong></p> <ul> <li>Hands-on experience connecting software to lab robots and instruments (liquid handlers, plate readers, scheduling software, LIMS), ideally in an automated lab.</li> <li>Strong engineering skills: you can take an LLM-powered tool from prototype to production code, and write evals to measure its performance.</li> <li>A scientist's instinct for how experiments work: you can spot what's worth automating, and where AI might fail or be unsafe in the physical world.</li> <li>Experience working directly with external customers or partners in a technical role.</li> <li>Clear written and verbal communication: you’ll write docs other labs can use without you and give talks that inspire and earn researchers' trust.</li> <li>A scrappy mentality–comfortable wearing multiple hats, building from scratch, driving clarity in ambiguous situations, and doing whatever it takes to further the mission.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£225,000</span><span class=\"divider\">&mdash;</span><span>£255,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
-      "responsibilities": [],
-      "requirements": [],
-      "preferredQualifications": [],
-      "skills": [
-        "llm",
-        "responsible-ai"
-      ],
-      "constraints": [],
-      "publishedAt": "2026-10-13T07:46:09-04:00",
-      "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
-      "status": "active",
-      "contentFingerprint": "b29d3ea23f327d6f93a2932c89ac34ccf9c55dfaa9e50f513a421aa4846b5016",
-      "intelligence": {
-        "jobId": "greenhouse:5440821008",
-        "matchScore": 37,
-        "analysisMode": "e5",
-        "componentScores": {
-          "skill": 38,
-          "evidence": 38,
-          "semantic": 12,
-          "adjacency": 66,
-          "constraints": 50
-        },
-        "matchedEvidence": [
-          {
-            "evidenceId": "ev-ai-boundary",
-            "requirement": "岗位技能要求：responsible ai",
-            "score": 76
-          }
-        ],
-        "strengths": [
-          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
-        ],
-        "gaps": [
-          "待补证据：llm"
-        ],
-        "hardBlockers": [],
-        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2781,17 +2593,17 @@
       "constraints": [],
       "publishedAt": "2026-05-20T18:53:11-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "b0f750b7aa41187b2405aa6c5801304625886a25abc631b6c720cbd2c8b481e6",
       "intelligence": {
         "jobId": "greenhouse:5224564008",
-        "matchScore": 36,
+        "matchScore": 37,
         "analysisMode": "e5",
         "componentScores": {
           "skill": 34,
           "evidence": 35,
-          "semantic": 20,
+          "semantic": 22,
           "adjacency": 66,
           "constraints": 50
         },
@@ -2818,7 +2630,195 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5390754008",
+      "source": "greenhouse",
+      "sourceJobId": "5390754008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5390754008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
+      "company": "Anthropic",
+      "title": "Applied AI Engineer, Enterprise",
+      "normalizedTitle": "applied ai engineer, enterprise",
+      "roleFamily": "ai-engineering",
+      "locations": [
+        "Paris, France"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">À propos du poste</h3> <p class=\"font-claude-response-body break-words whitespace-normal\">En tant qu'ingénieur·e en IA appliquée au sein de notre équipe Entreprise, votre rôle est de guider certaines des plus grandes entreprises de France vers la frontière de l'IA et de les aider à déployer Claude dans leurs opérations, leurs produits et leurs méthodes de travail. Vous deviendrez le·la spécialiste incontournable de la plateforme Claude et le·la conseiller·ère technique de confiance de vos clients, en conseillant leurs équipes d'ingénierie sur l'architecture, la conception d'agents et l'évaluation, et en travaillant avec les dirigeants et les cadres supérieurs qui sponsorisent ces programmes pour démontrer la valeur ajoutée de Claude et les aider à prendre une décision éclairée quant à l'adoption de Claude.</p> <p class=\"font-claude-response-body break-words whitespace-normal\">Les transactions avec les entreprises sont différentes. Les cycles d'approvisionnement sont plus longs, davantage de parties prenantes sont impliquées, et la réussite dépend de la capacité à relier le travail technique aux résultats qui importent pour le conseil d'administration. Vous serez tout aussi à l'aise pour conseiller une équipe d'ingénierie sur l'évaluation et l'architecture que pour présenter un dossier de valeur à un CIO ou un CTO, et vous porterez le fil technique à travers chaque étape d'un engagement s'étalant sur plusieurs trimestres.</p> <p class=\"font-claude-response-body break-words whitespace-normal\">Une grande partie de ce travail se déroule en français, avec des cadres dirigeants et des équipes d'ingénierie françaises, c'est pourquoi un français natif ou courant est essentiel pour ce poste. Vous travaillerez en étroite collaboration avec les responsables de comptes Entreprise et les architectes IA appliquée pour accompagner chaque client depuis la première conversation, à travers l'évaluation technique, la création de valeur et les achats, jusqu'à la décision de développer sur Claude. Une fois leur décision prise, vous préparerez leur partenaire d'intégration système à assurer la mise en œuvre, en définissant ensemble l'architecture cible et les critères de réussite, et vous resterez proche du client en tant que conseiller·ère technique sur Claude pendant tout le déploiement, tandis que le partenaire se chargera de la construction. En travaillant aux côtés des équipes Produit et Ingénierie d'Anthropic, vous mettrez à profit votre connaissance de la plateforme Claude pour conseiller sur l'évaluation, recommander des architectures répondant aux exigences de sécurité et d'échelle des entreprises, et créer les ressources techniques et commerciales qui aident les grandes organisations à réussir avec Claude.</p> <h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">Responsabilités</h3> <ul class=\"[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3 print:block print:space-y-1\"> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Travailler en partenariat avec les responsables de comptes et les architectes en IA appliquée pour accompagner les clients entreprises en France depuis le premier échange jusqu'à la décision d'adopter Claude, en passant par l'évaluation technique, la validation de la valeur et le processus d'achat</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Piloter le volet technique de chaque opportunité jusqu'à cette décision, et rester le·la conseiller·ère technique du client sur Claude pendant son déploiement</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Préparer les clients et leurs partenaires d'intégration de systèmes à assurer la livraison : convenir de l'architecture cible, définir les critères de réussite, et rester disponible pour conseiller l'équipe de livraison au fur et à mesure de l'avancement de la construction</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Guider les clients grandes entreprises vers l'avant-garde de l'IA, en les conseillant sur la manière de déployer Claude dans leurs opérations, leurs produits et leurs méthodes de travail</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Aider les équipes d'ingénierie des clients à voir comment elles pourraient développer sur Claude, en couvrant l'architecture, la conception d'agents et l'évaluation, afin qu'elles puissent prendre une décision en toute confiance</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Élaborer et présenter le dossier de valeur commerciale de Claude auprès des dirigeants et des cadres supérieurs, en français et en anglais, en associant les capacités techniques à des résultats mesurables tels que les coûts, les revenus, les risques et le délai de mise sur le marché</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Guider les clients à travers de longs cycles d'approvisionnement et d'adoption impliquant de multiples parties prenantes, notamment les évaluations techniques, les preuves de concept, les revues de sécurité et d'architecture, jusqu'à la définition d'une feuille de route claire vers la mise en production</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Travailler avec les responsables de comptes sur la stratégie de compte, la qualification des opportunités commerciales et les plans d'engagement des dirigeants, et avec les architectes en IA appliquée pour assurer la continuité et le partage du contexte à travers chaque engagement</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Organiser des briefings exécutifs, des ateliers techniques et des sessions de formation destinés à la fois aux dirigeants et aux équipes d'ingénierie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Naviguer au sein des exigences de l'entreprise en matière de sécurité, de conformité, de résidence des données et de gouvernance, en collaborant avec les équipes internes d'Anthropic si nécessaire</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Identifier les modèles à travers les engagements auprès des entreprises et transmettre les informations aux équipes Produit, Ingénierie et à l'équipe IA appliquée élargie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Se rendre sur les sites des clients en France pour des réunions de direction, des ateliers et l'établissement de relations</li> </ul> <h3 class=\"mt-3 -mb-1 text-[1.125rem] font-bold\">Vous conviendrez particulièrement si vous avez</h3> <ul class=\"[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3 print:block print:space-y-1\"> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Français courant, écrit et parlé, car vous travaillerez au quotidien avec des clients entreprises français, aussi bien au niveau des dirigeants qu'au niveau ingénierie</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Plus de 6 ans d'expérience en tant qu'ingénieur·e logiciel, architecte de solutions, ingénieur·e en déploiement avancé ou fondateur·rice technique</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans un poste d'avant-vente ou de conseil technique auprès de grandes entreprises, idéalement sur le marché français, y compris la définition du périmètre et la conception de solutions complexes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans la vente basée sur la valeur, ce qui signifie que vous êtes en mesure d'élaborer un dossier commercial, de quantifier l'impact et de le présenter à des décideurs de haut niveau</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">L'aisance à présenter et à établir des relations avec des parties prenantes de niveau C et VP</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience dans la prise en charge de la réussite technique des transactions avec les entreprises : évaluations, preuves de concept et audits techniques préalables avec les équipes d'ingénierie, de sécurité, juridique et des achats</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience en production avec des applications propulsées par des LLM, incluant le prompting, l'ingénierie du contexte, les architectures d'agents, les cadres d'évaluation et le déploiement à grande échelle</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une expérience pratique en ingénierie, incluant la conception et le déploiement d'applications en production, afin de pouvoir échanger avec les responsables techniques et leurs équipes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Une familiarité avec les exigences en matière de sécurité, de conformité et d'architecture d'entreprise, et une expérience dans la résolution de ces problématiques avec les équipes clientes</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">La capacité à expliquer clairement des concepts complexes d'IA à des publics techniques et dirigeants, et à naviguer entre des secteurs tels que les services financiers, les soins de santé, le commerce de détail et l'industrie manufacturière</li> <li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Un intérêt marqué pour la mise en place de technologies puissantes sûres et bénéfiques</li> </ul> <h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer on our Enterprise team, your role is to guide some of France's largest businesses to the frontier of AI and help them deploy Claude into their operations, their products, and their ways of working. You will become the go-to Claude Platform specialist and trusted technical advisor for your customers, advising their engineering teams on architecture, agent design, and evaluation, and working with the C-level and senior executives who sponsor these programmes to show the business value Claude can create and help them reach a confident decision to build on Claude.</p> <p>Enterprise deals are different. Procurement cycles are longer, more stakeholders are involved, and success depends on being able to connect the technical work to the outcomes the boardroom cares about. You will be as comfortable advising an engineering team on evaluation and architecture as you are presenting a value case to a CIO or CTO, and you will carry the technical thread across every stage of a multi-quarter engagement. Much of this work happens in French, with French executives and engineering teams, so fluent French is essential for the role.</p> <p>You will partner closely with Enterprise Account Executives and Applied AI Architects to take each customer from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude. Once they have decided, you set their systems integration partner up to deliver, agreeing the target architecture and what good looks like, and you stay close as the customer's technical advisor on Claude throughout deployment, while the partner does the build. Working alongside Anthropic's Product and Engineering teams, you will use your knowledge of the Claude Platform to advise on evaluation, recommend architectures that meet enterprise security and scale requirements, and create the technical and business resources that help large organisations succeed with Claude.</p> <h2><strong>Responsibilities</strong></h2> <ul> <li>Partner with Enterprise Account Executives and Applied AI Architects to take enterprise customers in France from first conversation, through technical evaluation, proof of value and procurement, to the decision to build on Claude</li> <li>Lead the technical side of each opportunity through to that decision, and remain the customer's technical advisor on Claude as they deploy</li> <li>Set customers and their systems integration partners up to deliver: agree the target architecture, define what good looks like, and stay on hand to advise the delivery team as the build progresses</li> <li>Guide enterprise customers to the frontier of AI, advising them on how to deploy Claude into their operations, their products, and their ways of working</li> <li>Help customer engineering teams see how they would build on Claude, covering architecture, agent design and evaluation, so they can make a confident decision</li> <li>Build and present the business value case for Claude with C-level and senior executives, in French and English, linking technical capabilities to measurable outcomes such as cost, revenue, risk, and time to market</li> <li>Guide customers through long, multi-stakeholder procurement and adoption cycles, including technical evaluations, proofs of concept, security and architecture reviews, and a clear path to production</li> <li>Work with Account Executives on account strategy, deal qualification, and executive engagement plans, and with Applied AI Architects to keep context and continuity across every engagement</li> <li>Run executive briefings, technical workshops, and enablement sessions for both leadership and engineering audiences</li> <li>Navigate enterprise requirements around security, compliance, data residency, and governance, working with Anthropic's internal teams where needed</li> <li>Identify patterns across enterprise engagements and feed insights back to Product, Engineering, and the wider Applied AI team</li> <li>Travel to customer sites across France for executive meetings, workshops, and relationship building</li> </ul> <h2><strong>You may be a good fit if you have</strong></h2> <ul> <li>Fluent French, written and spoken, as you will work day to day with French enterprise customers at both executive and engineering level</li> <li>6+ years of experience as a Software Engineer, Solutions Architect, Forward Deployed Engineer, or technical founder</li> <li>Experience in a pre-sales or technical advisory role selling into large enterprises, ideally in the French market, including scoping and designing complex solutions</li> <li>Experience with value-based selling, meaning you can build a business case, quantify impact, and present it to senior decision makers</li> <li>Comfort presenting to, and building relationships with, C-level and VP-level stakeholders</li> <li>Experience owning the technical win in enterprise deals: evaluations, proofs of concept and technical due diligence with engineering, security, legal and procurement teams</li> <li>Production experience with LLM-powered applications, including prompting, context engineering, agent architectures, evaluation frameworks, and deployment at scale</li> <li>A hands-on engineering background, including building and deploying production applications, so you can relate to engineering leaders and their teams</li> <li>Familiarity with enterprise security, compliance, and architecture requirements, and experience working through them with customer teams</li> <li>The ability to explain complex AI concepts clearly to both technical and executive audiences, and to move between industries such as financial services, healthcare, retail, and manufacturing</li> <li>A passion for making powerful technology safe and beneficial</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>€220.000</span><span class=\"divider\">&mdash;</span><span>€235.000 EUR</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "llm",
+        "responsible-ai"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-08-20T09:01:59-04:00",
+      "updatedAt": "2026-12-07T14:18:07-05:00",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
+      "status": "active",
+      "contentFingerprint": "33bc27ec4a05f6197fc46b671c61f8c38f96a0f699df6ee00e3fa2df76776d48",
+      "intelligence": {
+        "jobId": "greenhouse:5390754008",
+        "matchScore": 37,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 38,
+          "evidence": 38,
+          "semantic": 11,
+          "adjacency": 66,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [
+          "待补证据：llm"
+        ],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5432575008",
+      "source": "greenhouse",
+      "sourceJobId": "5432575008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5432575008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
+      "company": "Anthropic",
+      "title": "Applied AI Engineer, Startups",
+      "normalizedTitle": "applied ai engineer, startups",
+      "roleFamily": "ai-engineering",
+      "locations": [
+        "London, UK"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer at Anthropic, you will be a trusted technical advisor helping tech-forward companies build on the Claude Developer Platform as they grow and scale. You'll lead deep technical engagements, partnering directly with engineering teams to help them develop their products on top of Claude - advising on implementation, agent design, and working alongside them to build at the frontier of AI.<br><br>Working closely with Applied AI Architects, Account Executives, and Anthropic's Product and Engineering teams, you'll guide customers through deep technical engagements. You'll leverage your AI engineering expertise to develop custom evaluation frameworks, design scalable architectures, and create the technical resources that enable tech-forward businesses to succeed with Claude.</p> <h3><strong>Responsibilities</strong></h3> <ul> <li> <p>Serve as a deep technical advisor to high-growth, tech-forward companies, working alongside them to build innovative use cases that push the boundaries of AI</p> </li> <li> <p>Work hands-on with customer engineering teams: pair programming, architecture reviews, and code contributions that accelerate their development</p> </li> <li> <p>Develop prototypes and technical documentation—including evaluation suites, AI engineering techniques, and architecture diagrams—that enable customers to build and scale with Claude</p> </li> <li> <p>Collaborate closely with Applied AI Architects to maintain context and continuity across customer engagements</p> </li> <li> <p>Identify patterns across engagements and contribute insights back to Product, Engineering, and the broader Applied AI team</p> </li> <li> <p>Create technical content for developer audiences including documentation, tutorials, and sample code</p> </li> <li> <p>Foster community engagement through hackathons, webinars, technical office hours, and developer-focused events</p> </li> <li> <p>Travel to customer sites for workshops, implementation support, and relationship building</p> </li> </ul> <h3><br><strong>You may be a good fit if you have</strong></h3> <ul> <li> <p>4+ years of experience as a Software Engineer, Forward Deployed Engineer, or technical founder</p> </li> <li> <p>Experience in a customer-facing or pre-sales technical role - partnering with customers to scope, design, and deliver solutions</p> </li> <li> <p>Production experience building LLM-powered applications, including prompting, context engineering, agent architectures, evaluation frameworks, and deployment at scale</p> </li> <li> <p>Strong programming skills with proficiency in Python and experience building production applications</p> </li> <li> <p>Experience working with high-growth, tech-forward companies</p> </li> <li> <p>Ability to context-switch across industries (healthcare, fintech, etc.) and use cases</p> </li> <li> <p>Builder credibility that earns trust with technical founders and engineering leaders - you've shipped products and can speak from experience</p> </li> <li> <p>Strong technical communication skills with the ability to translate complex AI concepts into architectural decisions and actionable implementation plans</p> </li> <li> <p>Experience facilitating technical workshops, hackathons, or developer-focused events</p> </li> <li> <p>Passion for making powerful technology safe and beneficial</p> </li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£225,000</span><span class=\"divider\">&mdash;</span><span>£255,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "llm",
+        "responsible-ai",
+        "python"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-09-23T05:01:26-04:00",
+      "updatedAt": "2026-12-01T13:29:50-05:00",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
+      "status": "active",
+      "contentFingerprint": "fb4e17a6b8dff1af2cdbe65593ffacda0d6311b0f6a7377419f0aa7399f07ab5",
+      "intelligence": {
+        "jobId": "greenhouse:5432575008",
+        "matchScore": 37,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 25,
+          "evidence": 25,
+          "semantic": 52,
+          "adjacency": 66,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [
+          "待补证据：llm",
+          "待补证据：python"
+        ],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
+        "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
+      }
+    },
+    {
+      "id": "greenhouse:5440821008",
+      "source": "greenhouse",
+      "sourceJobId": "5440821008",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+      "sourceUrls": [
+        "https://job-boards.greenhouse.io/anthropic/jobs/5440821008"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+      "company": "Anthropic",
+      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+      "normalizedTitle": "applied ai engineer, beneficial deployments (lab automation)",
+      "roleFamily": "ai-engineering",
+      "locations": [
+        "London, UK"
+      ],
+      "workplaceType": "hybrid",
+      "language": "en",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Anthropic</strong></p> <p>Anthropic's mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p> <p><strong>About Beneficial Deployments</strong>&nbsp;</p> <p>Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences — focusing on raising the floor for those who need it most.</p> <p><strong>About the Role</strong></p> <p>We're looking for an Applied AI Engineer to join our Beneficial Deployments, Life Sciences team. Our goal is for Claude to close the loop on scientific discovery, and a significant part of this is helping Claude to drive scientific hardware and software. You'll help deploy the Model Hardware Standard (MHS) to labs doing the world’s most important research. You’ll scale what you learn in the field by contributing back to the standard, building scalable assets, and driving associated internal product and research direction.</p> <p><strong>Responsibilities</strong></p> <ul> <li>Work with labs to automate their experiments end-to-end with Claude - from advising, to prototyping, to writing production code.</li> <li>Drive product, engineering and research direction based on field experience - e.g. building evals to measure limitations of our models in the physical world (capabilities and safety), developing new features on MHS, etc.</li> <li>Scale your impact to the long tail of labs through reusable cookbooks, documentation, and other assets.</li> <li>Be an EMEA ambassador for Claude in the lab - you’ll both inspire and build trust with scientific audiences, from small settings to large conferences.</li> <li>This role will require significant travel</li> </ul> <p><strong>You Might Be a Good Fit If You Have</strong></p> <ul> <li>Hands-on experience connecting software to lab robots and instruments (liquid handlers, plate readers, scheduling software, LIMS), ideally in an automated lab.</li> <li>Strong engineering skills: you can take an LLM-powered tool from prototype to production code, and write evals to measure its performance.</li> <li>A scientist's instinct for how experiments work: you can spot what's worth automating, and where AI might fail or be unsafe in the physical world.</li> <li>Experience working directly with external customers or partners in a technical role.</li> <li>Clear written and verbal communication: you’ll write docs other labs can use without you and give talks that inspire and earn researchers' trust.</li> <li>A scrappy mentality–comfortable wearing multiple hats, building from scratch, driving clarity in ambiguous situations, and doing whatever it takes to further the mission.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>The annual compensation range for this role is listed below.&nbsp;</p> <p>For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=\"title\">Annual Salary:</div><div class=\"pay-range\"><span>£225,000</span><span class=\"divider\">&mdash;</span><span>£255,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2><strong>Logistics</strong></h2> <p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p> <p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p> <p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p> <p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p> <p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p> <p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=\"bold\">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=\"underline\"><a class=\"c-link c-link--underline\" href=\"http://anthropic.com/careers\" target=\"_blank\" data-stringify-link=\"http://anthropic.com/careers\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p> <h2><strong>How we're different</strong></h2> <p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p> <p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p> <h2><strong>Come work with us!</strong></h2> <p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=\"bold\">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=\"c-link\" href=\"https://www.anthropic.com/candidate-ai-guidance\" target=\"_blank\" data-stringify-link=\"https://www.anthropic.com/candidate-ai-guidance\" data-sk=\"tooltip_parent\">our policy</a> for using AI in our application process.</p></div>",
+      "responsibilities": [],
+      "requirements": [],
+      "preferredQualifications": [],
+      "skills": [
+        "llm",
+        "responsible-ai"
+      ],
+      "constraints": [],
+      "publishedAt": "2026-10-13T07:46:09-04:00",
+      "updatedAt": "2026-12-01T13:29:50-05:00",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
+      "status": "active",
+      "contentFingerprint": "b29d3ea23f327d6f93a2932c89ac34ccf9c55dfaa9e50f513a421aa4846b5016",
+      "intelligence": {
+        "jobId": "greenhouse:5440821008",
+        "matchScore": 37,
+        "analysisMode": "e5",
+        "componentScores": {
+          "skill": 38,
+          "evidence": 38,
+          "semantic": 14,
+          "adjacency": 66,
+          "constraints": 50
+        },
+        "matchedEvidence": [
+          {
+            "evidenceId": "ev-ai-boundary",
+            "requirement": "岗位技能要求：responsible ai",
+            "score": 76
+          }
+        ],
+        "strengths": [
+          "岗位技能要求：responsible ai ↔ AI 分类与人工复核"
+        ],
+        "gaps": [
+          "待补证据：llm"
+        ],
+        "hardBlockers": [],
+        "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2851,7 +2851,7 @@
       "constraints": [],
       "publishedAt": "2026-10-15T18:50:02-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "eeca01b50e4d3250bc962c360a8cad455e218dfa77bb2b5d1e10dd3b203371d5",
       "intelligence": {
@@ -2880,7 +2880,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2916,7 +2916,7 @@
       "constraints": [],
       "publishedAt": "2026-06-08T16:10:07-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "083577bb2c2c74b5b3088b2045376d3afa73645775600b96f75e9f3308891683",
       "intelligence": {
@@ -2953,7 +2953,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2990,7 +2990,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:53:28-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "710486f74c5ba456667c31a4ee6b189d2a9bbe3031882ff2e66058a1e6329b9c",
       "intelligence": {
@@ -3028,7 +3028,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3064,7 +3064,7 @@
       "constraints": [],
       "publishedAt": "2026-10-05T14:08:14-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "2e7b5a970b72c7713adbc6d0602e2a4e0c3f38f65fc6e49b112ddcd6ed6f84d5",
       "intelligence": {
@@ -3101,7 +3101,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3135,7 +3135,7 @@
       "constraints": [],
       "publishedAt": "2026-11-18T11:26:55-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "a1802bbbb72562b3fdef3ea134f37e22ef29c774b05d36c5c29864793e366e54",
       "intelligence": {
@@ -3145,7 +3145,7 @@
         "componentScores": {
           "skill": 25,
           "evidence": 25,
-          "semantic": 15,
+          "semantic": 17,
           "adjacency": 66,
           "constraints": 50
         },
@@ -3165,7 +3165,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3200,7 +3200,7 @@
       "constraints": [],
       "publishedAt": "2026-08-25T18:59:04-04:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "9891698147f922bb154f50934307d9053f775527caa4949c21b01ec194c03643",
       "intelligence": {
@@ -3210,7 +3210,7 @@
         "componentScores": {
           "skill": 19,
           "evidence": 19,
-          "semantic": 24,
+          "semantic": 26,
           "adjacency": 66,
           "constraints": 50
         },
@@ -3231,7 +3231,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3266,7 +3266,7 @@
       "constraints": [],
       "publishedAt": "2026-01-08T15:47:40-05:00",
       "updatedAt": "2026-12-01T13:29:50-05:00",
-      "fetchedAt": "2026-12-07T08:03:40.282Z",
+      "fetchedAt": "2026-12-07T21:52:44.705Z",
       "status": "active",
       "contentFingerprint": "b56ebf81a142650d27fc0c023064721001d61ca4c73bcb979d2f64baa0a25350",
       "intelligence": {
@@ -3297,7 +3297,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-07T08:03:39.910Z",
+        "analyzedAt": "2026-12-07T21:52:44.259Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     }
