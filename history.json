@@ -19278,7 +19278,8 @@
       "greenhouse:5477416008",
       "greenhouse:5483945008",
       "greenhouse:5489567008",
-      "greenhouse:5506000008"
+      "greenhouse:5506000008",
+      "greenhouse:5506988008"
     ],
     "skillJobIds": {
       "api-integration": [
@@ -19328,7 +19329,8 @@
         "greenhouse:5454650008",
         "greenhouse:5454673008",
         "greenhouse:5477416008",
-        "greenhouse:5483945008"
+        "greenhouse:5483945008",
+        "greenhouse:5506988008"
       ],
       "machine-learning": [
         "greenhouse:4610158008",
@@ -19444,7 +19446,8 @@
         "greenhouse:5477416008",
         "greenhouse:5483945008",
         "greenhouse:5489567008",
-        "greenhouse:5506000008"
+        "greenhouse:5506000008",
+        "greenhouse:5506988008"
       ],
       "sql": [
         "greenhouse:5224564008",
@@ -19496,7 +19499,8 @@
         "greenhouse:5454673008",
         "greenhouse:5477416008",
         "greenhouse:5483945008",
-        "greenhouse:5506000008"
+        "greenhouse:5506000008",
+        "greenhouse:5506988008"
       ],
       "data-science": [
         "greenhouse:4017544008",
