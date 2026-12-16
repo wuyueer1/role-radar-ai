@@ -18953,7 +18953,6 @@
       "greenhouse:5390966008",
       "greenhouse:5411560008",
       "greenhouse:5419869008",
-      "greenhouse:5432575008",
       "greenhouse:5436684008",
       "greenhouse:5436697008",
       "greenhouse:5437172008",
@@ -18967,11 +18966,11 @@
       "greenhouse:5467099008",
       "greenhouse:5468937008",
       "greenhouse:5468939008",
-      "greenhouse:5477416008",
       "greenhouse:5483945008",
       "greenhouse:5489567008",
       "greenhouse:5506000008",
-      "greenhouse:5506988008"
+      "greenhouse:5506988008",
+      "greenhouse:5512426008"
     ],
     "skillJobIds": {
       "api-integration": [
@@ -19008,7 +19007,6 @@
         "greenhouse:5390811008",
         "greenhouse:5390966008",
         "greenhouse:5411560008",
-        "greenhouse:5432575008",
         "greenhouse:5436684008",
         "greenhouse:5436697008",
         "greenhouse:5437172008",
@@ -19016,7 +19014,6 @@
         "greenhouse:5445410008",
         "greenhouse:5445760008",
         "greenhouse:5454673008",
-        "greenhouse:5477416008",
         "greenhouse:5483945008",
         "greenhouse:5506988008"
       ],
@@ -19041,7 +19038,8 @@
         "greenhouse:5468937008",
         "greenhouse:5468939008",
         "greenhouse:5489567008",
-        "greenhouse:5506000008"
+        "greenhouse:5506000008",
+        "greenhouse:5512426008"
       ],
       "nlp-embeddings": [
         "greenhouse:4610158008",
@@ -19072,7 +19070,6 @@
         "greenhouse:5390774008",
         "greenhouse:5390966008",
         "greenhouse:5419869008",
-        "greenhouse:5432575008",
         "greenhouse:5436684008",
         "greenhouse:5436697008",
         "greenhouse:5438044008",
@@ -19084,7 +19081,8 @@
         "greenhouse:5468937008",
         "greenhouse:5468939008",
         "greenhouse:5483945008",
-        "greenhouse:5489567008"
+        "greenhouse:5489567008",
+        "greenhouse:5512426008"
       ],
       "responsible-ai": [
         "greenhouse:4017544008",
@@ -19115,7 +19113,6 @@
         "greenhouse:5390966008",
         "greenhouse:5411560008",
         "greenhouse:5419869008",
-        "greenhouse:5432575008",
         "greenhouse:5436684008",
         "greenhouse:5436697008",
         "greenhouse:5437172008",
@@ -19129,11 +19126,11 @@
         "greenhouse:5467099008",
         "greenhouse:5468937008",
         "greenhouse:5468939008",
-        "greenhouse:5477416008",
         "greenhouse:5483945008",
         "greenhouse:5489567008",
         "greenhouse:5506000008",
-        "greenhouse:5506988008"
+        "greenhouse:5506988008",
+        "greenhouse:5512426008"
       ],
       "sql": [
         "greenhouse:5362838008",
@@ -19172,7 +19169,6 @@
         "greenhouse:5390966008",
         "greenhouse:5411560008",
         "greenhouse:5419869008",
-        "greenhouse:5432575008",
         "greenhouse:5436684008",
         "greenhouse:5436697008",
         "greenhouse:5437172008",
@@ -19180,7 +19176,6 @@
         "greenhouse:5445410008",
         "greenhouse:5445760008",
         "greenhouse:5454673008",
-        "greenhouse:5477416008",
         "greenhouse:5483945008",
         "greenhouse:5506000008",
         "greenhouse:5506988008"
@@ -19201,7 +19196,8 @@
         "greenhouse:5467099008",
         "greenhouse:5468937008",
         "greenhouse:5468939008",
-        "greenhouse:5489567008"
+        "greenhouse:5489567008",
+        "greenhouse:5512426008"
       ]
     }
   }
