@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-17T05:49:48.737Z",
-  "dataRevision": "37d077f346f9c9f26c0d92bdc7d73ebb94f735da4047fc4688892c70c74b5793",
+  "snapshotAt": "2026-12-17T20:35:12.998Z",
+  "dataRevision": "14013f0feebc589b5b2b19f33b5cf07e5956c98c996fc9a01c974c448a87c84f",
   "sourceHealth": [
     {
       "sourceId": "anthropic-greenhouse",
       "company": "Anthropic",
       "status": "ok",
-      "fetchedAt": "2026-12-17T05:49:48.737Z",
-      "jobCount": 719,
+      "fetchedAt": "2026-12-17T20:35:12.998Z",
+      "jobCount": 721,
       "message": "Reviewed source contract valid"
     },
     {
       "sourceId": "binance-lever",
       "company": "Binance",
       "status": "ok",
-      "fetchedAt": "2026-12-17T05:49:48.737Z",
+      "fetchedAt": "2026-12-17T20:35:12.998Z",
       "jobCount": 4,
       "message": "Reviewed source contract valid"
     }
@@ -111,7 +111,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:48:00-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "cd16ef8ba2640c4fcfc01a434b3ddd43f1817ce810d056a694f1265bf1be5bdf",
       "intelligence": {
@@ -152,7 +152,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -185,7 +185,7 @@
       "constraints": [],
       "publishedAt": "2026-07-16T17:26:57-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "8232bf579f0a99aa06bc63a25eef02c7a5650f0e325edc8eaf3f509d41543eb4",
       "intelligence": {
@@ -218,7 +218,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -253,7 +253,7 @@
       "constraints": [],
       "publishedAt": "2026-08-14T19:48:45-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "32d21951200ad71798d26ce7c20f1cf52e8ac5f6bc348d68c32b9e27252bc44a",
       "intelligence": {
@@ -294,7 +294,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -329,7 +329,7 @@
       "constraints": [],
       "publishedAt": "2026-10-25T20:37:52-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "03633a7afab00b05132b7769a98492c1af3d2c7ec232b7e4bbba6efeccd40b88",
       "intelligence": {
@@ -370,7 +370,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -403,7 +403,7 @@
       "constraints": [],
       "publishedAt": "2026-12-08T19:30:24-05:00",
       "updatedAt": "2026-12-15T09:57:28-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "2f477ea6e0412756dd1dad93c2f64903d7eb378b40f5ea6f44f5c3a2ab0f4698",
       "intelligence": {
@@ -436,7 +436,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -468,7 +468,7 @@
       "constraints": [],
       "publishedAt": "2024-04-22T12:52:37-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "8adbb630d50d752af69e4f695f1aa46824914eca10b6c041dcafa2dddc09d429",
       "intelligence": {
@@ -495,7 +495,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -530,7 +530,7 @@
       "constraints": [],
       "publishedAt": "2026-10-29T19:45:44-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "067457e5b5635770a3081e07993c3c76ee435dcc4bf06264805ca6fb3d9b380d",
       "intelligence": {
@@ -571,7 +571,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -604,7 +604,7 @@
       "constraints": [],
       "publishedAt": "2025-10-10T13:58:48-04:00",
       "updatedAt": "2026-12-15T09:57:26-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "4c0ac6c0b6c09da3a62e4d909d83711451d19df54fe3dc3a1f9dc1e56d69f5ee",
       "intelligence": {
@@ -637,7 +637,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -670,7 +670,7 @@
       "constraints": [],
       "publishedAt": "2026-04-23T10:35:36-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "8d1b01b29fa5d59fb9d1eead5715b850a8825cdaff3eecb3e0d7b7d93a017145",
       "intelligence": {
@@ -703,7 +703,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -736,7 +736,7 @@
       "constraints": [],
       "publishedAt": "2026-04-23T10:43:13-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "b6d55b1bdff3d4735a226693d2bb7d560dd8a560dfbf2702834ad2b3f018b22b",
       "intelligence": {
@@ -769,7 +769,7 @@
         "gaps": [],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -804,7 +804,7 @@
       "constraints": [],
       "publishedAt": "2026-01-13T23:54:46-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "d99818b5a345e60c1c570acca373e19b94f4baf4f142f3879ffc2a25669a207f",
       "intelligence": {
@@ -845,7 +845,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -881,7 +881,7 @@
       "constraints": [],
       "publishedAt": "2025-03-31T14:08:49-04:00",
       "updatedAt": "2026-12-16T13:38:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "3196408abf2df3ca1e05b0cdf66160f75241162dc12d6b468672e08ee72aca3d",
       "intelligence": {
@@ -923,7 +923,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -958,7 +958,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T12:22:17-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "b5d6b276b4bb8e0725d1793820cdfde14b169f452951ff99bf014d770c9b5a17",
       "intelligence": {
@@ -999,7 +999,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1033,7 +1033,7 @@
       "constraints": [],
       "publishedAt": "2026-12-16T15:21:40-05:00",
       "updatedAt": "2026-12-16T15:21:40-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "0d37820e282af6087e09e488c64f30df8cf39ab8356afb7eeac5793dee579db7",
       "intelligence": {
@@ -1068,7 +1068,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1104,7 +1104,7 @@
       "constraints": [],
       "publishedAt": "2025-04-14T16:30:00-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "893e54916f38900f8f05cd745262e6307c6e08ca0553881338195eed3610872c",
       "intelligence": {
@@ -1146,7 +1146,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1180,7 +1180,7 @@
       "constraints": [],
       "publishedAt": "2026-11-05T13:52:27-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "f34b2dbe265ff7dca47a56dc68e3356a037a2f0a004d128c4d0ab1e6916fae66",
       "intelligence": {
@@ -1215,7 +1215,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1251,7 +1251,7 @@
       "constraints": [],
       "publishedAt": "2026-06-02T18:08:52-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "e524559b1762427e282d10078b9cda228de2218ac534a6bc512b073921008872",
       "intelligence": {
@@ -1293,7 +1293,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1329,7 +1329,7 @@
       "constraints": [],
       "publishedAt": "2026-07-22T14:09:36-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "f56781b2aa4fbf0c759d6419642c78125ea0b2b0a7985aeee29535770f3a6049",
       "intelligence": {
@@ -1371,7 +1371,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1405,7 +1405,7 @@
       "constraints": [],
       "publishedAt": "2026-06-30T13:39:33-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "f50e76622d39ccb9bcaa96a6ab55e6e2a45b53954668454a2ca8fcac2c0f2006",
       "intelligence": {
@@ -1440,7 +1440,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1474,7 +1474,7 @@
       "constraints": [],
       "publishedAt": "2026-09-01T12:25:46-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "72e1a457c6223ab285a3a65c9728d89a18fea629badab0b59934620326aa4857",
       "intelligence": {
@@ -1509,7 +1509,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1542,7 +1542,7 @@
       "constraints": [],
       "publishedAt": "2026-09-29T15:03:37-04:00",
       "updatedAt": "2026-12-15T09:57:27-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "982d147db3ddbdf0b1958098339f82e065963696d04ecb978939d6b38fcb2f07",
       "intelligence": {
@@ -1571,7 +1571,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1605,7 +1605,7 @@
       "constraints": [],
       "publishedAt": "2026-11-21T07:52:27-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "f75a8cf12798d4d4cc9dfd933d00a70fbec905dbca2763c581840fb6e13f2dd2",
       "intelligence": {
@@ -1640,7 +1640,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1673,7 +1673,7 @@
       "constraints": [],
       "publishedAt": "2026-02-12T03:43:42-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "751fe47ee2e950a160b6d9bc4fc7cff236c96ae2f272611ebf3acb85b0b72bb6",
       "intelligence": {
@@ -1702,7 +1702,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1736,7 +1736,7 @@
       "constraints": [],
       "publishedAt": "2026-09-09T15:19:17-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "56569e4d0708e3ae4a6c1d43a3734b88e473ab1ed94be6761f6caa4ea707b2d4",
       "intelligence": {
@@ -1771,7 +1771,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1807,7 +1807,7 @@
       "constraints": [],
       "publishedAt": "2026-08-17T15:13:40-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "491ec7d7a3c9bedbb1ca34801621f36eb09502893bd49cc91ab64ccf056e2009",
       "intelligence": {
@@ -1844,7 +1844,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1879,7 +1879,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T16:39:21-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "d911f93c72d900b6fe6cfc79866456cb62826cc43d4aa52c915e279c0a0c1de7",
       "intelligence": {
@@ -1915,7 +1915,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -1950,7 +1950,7 @@
       "constraints": [],
       "publishedAt": "2026-02-11T12:34:39-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "7e0e8756934210fa0b405926ee8b3e20f2a3bb4d5c69e8c007ead37f16ebff4a",
       "intelligence": {
@@ -1986,7 +1986,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2019,7 +2019,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T22:57:03-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "dc8df1bf8f1169ece04694b82fc11a139244625ff316af3173afa3ca0965619b",
       "intelligence": {
@@ -2048,7 +2048,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2081,7 +2081,7 @@
       "constraints": [],
       "publishedAt": "2026-12-10T00:53:17-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "702c5fdd75e30f53ccc5e4c572aee87450ba6781394d819468e976356527affa",
       "intelligence": {
@@ -2110,7 +2110,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2147,7 +2147,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:52:20-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "b374918719f9780a630705ea2548bb43096c83471e6f857a694b7cd279c940bb",
       "intelligence": {
@@ -2185,7 +2185,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2218,7 +2218,7 @@
       "constraints": [],
       "publishedAt": "2026-09-04T11:26:23-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "fb00103968e424a0b73a1dac49b34ba478bff5331db15d8a404fc6764c240b2a",
       "intelligence": {
@@ -2247,7 +2247,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2280,7 +2280,7 @@
       "constraints": [],
       "publishedAt": "2026-10-06T16:06:00-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "a5549d8ff99ed61bf5e132251c9d973305bdb4018a91d379762068470b6212c6",
       "intelligence": {
@@ -2309,7 +2309,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2342,7 +2342,7 @@
       "constraints": [],
       "publishedAt": "2026-12-11T16:12:20-05:00",
       "updatedAt": "2026-12-11T16:12:20-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "c2c161789fc2b97b845b233adad4f1bbad3717177c570ca1f734c4b48bd28040",
       "intelligence": {
@@ -2371,7 +2371,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2404,7 +2404,7 @@
       "constraints": [],
       "publishedAt": "2025-11-07T17:47:14-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "9031748e76667956a6ee1bf3656ed9c72e5b232b84559c9a7d16f0133be3fc70",
       "intelligence": {
@@ -2433,7 +2433,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2466,7 +2466,7 @@
       "constraints": [],
       "publishedAt": "2026-06-12T16:17:38-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "57c3fc5bacc66ccf0c95296940df63237114f2febda6ad995d2dc9f7213fc5b0",
       "intelligence": {
@@ -2495,7 +2495,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2528,7 +2528,7 @@
       "constraints": [],
       "publishedAt": "2026-04-28T03:53:55-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "d11f3584b307e272d66017da7048744b994deb062b5e022dbcb6bf9890ef3c7a",
       "intelligence": {
@@ -2557,7 +2557,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2593,7 +2593,7 @@
       "constraints": [],
       "publishedAt": "2026-10-06T20:00:19-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "a4d38922d50a33fc136ebf18495cd28e1a5286b6db34ddcce4aefdd2babd2373",
       "intelligence": {
@@ -2630,7 +2630,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2663,7 +2663,7 @@
       "constraints": [],
       "publishedAt": "2025-04-01T19:41:06-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "c0f64f13f10face7240b75f2714bc56cbe4a8ac1a94c1c4a2bfa347d3c3b1468",
       "intelligence": {
@@ -2692,7 +2692,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2725,7 +2725,7 @@
       "constraints": [],
       "publishedAt": "2026-08-20T09:01:59-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "33bc27ec4a05f6197fc46b671c61f8c38f96a0f699df6ee00e3fa2df76776d48",
       "intelligence": {
@@ -2754,7 +2754,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2787,7 +2787,7 @@
       "constraints": [],
       "publishedAt": "2026-10-15T18:50:02-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "eeca01b50e4d3250bc962c360a8cad455e218dfa77bb2b5d1e10dd3b203371d5",
       "intelligence": {
@@ -2816,7 +2816,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2852,7 +2852,7 @@
       "constraints": [],
       "publishedAt": "2026-06-08T16:10:07-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "083577bb2c2c74b5b3088b2045376d3afa73645775600b96f75e9f3308891683",
       "intelligence": {
@@ -2889,7 +2889,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -2926,7 +2926,7 @@
       "constraints": [],
       "publishedAt": "2026-09-28T14:53:28-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "710486f74c5ba456667c31a4ee6b189d2a9bbe3031882ff2e66058a1e6329b9c",
       "intelligence": {
@@ -2964,7 +2964,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3000,7 +3000,7 @@
       "constraints": [],
       "publishedAt": "2026-10-05T14:08:14-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "2e7b5a970b72c7713adbc6d0602e2a4e0c3f38f65fc6e49b112ddcd6ed6f84d5",
       "intelligence": {
@@ -3037,7 +3037,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3071,7 +3071,7 @@
       "constraints": [],
       "publishedAt": "2026-11-18T11:26:55-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "a1802bbbb72562b3fdef3ea134f37e22ef29c774b05d36c5c29864793e366e54",
       "intelligence": {
@@ -3101,7 +3101,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3136,7 +3136,7 @@
       "constraints": [],
       "publishedAt": "2026-08-25T18:59:04-04:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "9891698147f922bb154f50934307d9053f775527caa4949c21b01ec194c03643",
       "intelligence": {
@@ -3167,7 +3167,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     },
@@ -3202,7 +3202,7 @@
       "constraints": [],
       "publishedAt": "2026-01-08T15:47:40-05:00",
       "updatedAt": "2026-12-10T15:06:58-05:00",
-      "fetchedAt": "2026-12-17T05:49:49.197Z",
+      "fetchedAt": "2026-12-17T20:35:13.392Z",
       "status": "active",
       "contentFingerprint": "b56ebf81a142650d27fc0c023064721001d61ca4c73bcb979d2f64baa0a25350",
       "intelligence": {
@@ -3233,7 +3233,7 @@
         ],
         "hardBlockers": [],
         "explanation": "总分由五个可复算分量组成；语义分使用E5 岗位池百分位，不是录用或面试概率。",
-        "analyzedAt": "2026-12-17T05:49:48.737Z",
+        "analyzedAt": "2026-12-17T20:35:12.998Z",
         "modelRevision": "intfloat/multilingual-e5-small@fd1525a9"
       }
     }
