@@ -3,15 +3,15 @@
     "sourceId": "anthropic-greenhouse",
     "company": "Anthropic",
     "status": "ok",
-    "fetchedAt": "2026-12-18T20:32:28.397Z",
-    "jobCount": 722,
+    "fetchedAt": "2026-12-19T05:07:36.746Z",
+    "jobCount": 727,
     "message": "Reviewed source contract valid"
   },
   {
     "sourceId": "binance-lever",
     "company": "Binance",
     "status": "ok",
-    "fetchedAt": "2026-12-18T20:32:28.397Z",
+    "fetchedAt": "2026-12-19T05:07:36.746Z",
     "jobCount": 4,
     "message": "Reviewed source contract valid"
   }
